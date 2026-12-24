@@ -8,6 +8,7 @@ def enc(k):
     r=np.sqrt((x[np.abs(x)>.02]**2).mean());x=np.clip(x*min(.12/r,.97/np.abs(x).max()),-1,1)
     n=int(.02*sr);x[-n:]*=np.linspace(1,0,n)
     return len(x)/sr,subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-ar','24000','-b:a','32k','-write_xing','0','-id3v2_version','0','-f','mp3','-'],input=x.astype('float32').tobytes(),capture_output=True,check=True).stdout
+d={k:v for k,v in d.items() if not k.startswith('bg')}
 order=['map','comp','lang','math','geo','logic','sci','eye']
 ks=sorted(d,key=lambda k:(order.index(d[k]) if d[k] in order else 99,d[k]))
 with P(3) as p:R=list(p.map(enc,ks))
