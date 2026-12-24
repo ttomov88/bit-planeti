@@ -1,0 +1,41 @@
+<style>
+@keyframes twk{50%{opacity:.15}}
+@keyframes flt{50%{transform:translateY(-10px) rotate(1.500deg)}}
+@keyframes orb{to{transform:rotate(360deg)}}
+@keyframes wig{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg) scale(1.05)}}
+@keyframes shoot{0%,86%{transform:translate(0,0) rotate(155deg) scaleX(0);opacity:0}88%{opacity:1}100%{transform:translate(-46vw,22vw) rotate(155deg) scaleX(1);opacity:0}}
+@keyframes ufo{0%{transform:translate(-20vw,0)}25%{transform:translate(20vw,30px) rotate(6deg)}50%{transform:translate(60vw,-10px) rotate(-5deg)}75%,100%{transform:translate(125vw,26px)}}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+@keyframes wave{0%,60%,100%{transform:rotate(0)}66%,80%{transform:rotate(-125deg)}73%,87%{transform:rotate(-95deg)}}
+@keyframes glow{50%{fill:#ff5a3c}}
+@keyframes breathe{50%{transform:translateY(-4px)}}
+@keyframes talk{50%{transform:scaleY(2.1)}}
+@keyframes jump{0%,100%{transform:none}20%{transform:scale(1.12,.86)}50%{transform:translateY(-26px) rotate(-9deg) scale(.95,1.08)}75%{transform:translateY(0) scale(1.08,.92)}}
+@keyframes sad{30%,70%{transform:rotate(-10deg) translateY(5px)}}
+@keyframes rise{from{opacity:0;transform:translateY(34px) scale(.8)}}
+@keyframes drop{from{opacity:0;transform:translateY(-40px)}60%{transform:translateY(6px)}}
+@keyframes drift{from{transform:translateX(-30vw)}to{transform:translateX(105vw)}}
+@keyframes sway{0%,100%{transform:rotate(-6deg) translateY(2px)}50%{transform:rotate(6deg) translateY(-5px)}}
+@keyframes sea{to{transform:translateX(-120px)}}
+.bit{overflow:visible}.bit .bd{animation:breathe 3s ease-in-out infinite}.bit .ey{animation:blink 4.200s infinite;transform-origin:100px 76px}.bit .an{animation:glow 1.600s infinite}
+.bit .ar{transform-origin:158px 150px}.host .ar{animation:wave 6s 1s infinite}.bit .mo{transform-origin:100px 98px}.bit.tk .mo{animation:talk .26s infinite}
+.bit.hap{animation:jump .7s ease-out 2}.bit.sad{animation:sad .8s}
+.pl svg{overflow:visible;animation:flt 5s ease-in-out infinite;transition:scale .2s}.pl:hover svg{animation:flt 1.500s ease-in-out infinite;scale:1.08}.pl:active svg{scale:.9}
+.pl .orb{transform-origin:100px 100px;animation:orb 9s linear infinite}.pl .pd{transform-origin:100px 100px;animation:wig 3.600s ease-in-out infinite}
+.tw circle{animation:twk 3s infinite}.tw circle:nth-child(3n){animation-delay:-1s}.tw circle:nth-child(3n+1){animation-delay:-2.200s;animation-duration:4.500s}
+.sh{position:absolute;width:130px;height:4px;border-radius:4px;background:linear-gradient(90deg,#fff,#fff0);transform-origin:left;animation:shoot 9s ease-in infinite;opacity:0}
+.ufo{position:absolute;left:0;top:44%;width:92px;animation:ufo 26s 4s linear infinite backwards}
+.game,.gbar .bub,.par{animation:rise .45s backwards}.game .em{display:inline-block;align-self:start;animation:wig 2.800s ease-in-out infinite;transform-origin:50% 90%}
+#stage{isolation:isolate;animation:rise .45s}#stage.sc::before,#stage.sc::after{content:"";position:absolute;z-index:-1;left:0;top:7%;width:150px;height:46px;border-radius:40px;background:#fff;box-shadow:34px -20px 0 4px #fff,74px -8px 0 0 #fff;animation:drift 46s linear infinite}#stage.sc::after{top:24%;width:90px;height:30px;animation-duration:64s;animation-delay:-30s;opacity:.8}
+.opt,.row>button,.mc,.kb{animation:rise .4s backwards}.opt:nth-child(2),.row>:nth-child(2),.mc:nth-child(4n+2){animation-delay:.07s}.opt:nth-child(3),.row>:nth-child(3),.mc:nth-child(4n+3){animation-delay:.14s}.opt:nth-child(n+4),.row>:nth-child(n+4),.mc:nth-child(4n){animation-delay:.21s}
+.opt.shake,.row>.shake{animation:shake .15s 3}.opt.pop,.mc.pop{animation:pop .4s}.btn.pulse{animation:pulse 1s infinite}
+.opt{transition:scale .15s}.opt:hover{scale:1.05}.opt:active{scale:.94}
+#stage .q .em,#stage .em1:not(#rk){display:inline-block;animation:drop .5s backwards,flt 3.500s .5s ease-in-out infinite}
+.wbtn{transition:scale .15s}.wbtn:hover{scale:1.15;z-index:3}
+.sea{position:absolute;left:0;width:calc(100% + 120px);height:26px;background-repeat:repeat-x;animation:sea 3.500s linear infinite}
+.sea.b{animation-duration:5.500s;animation-direction:reverse}.sway{animation:sway 3s ease-in-out infinite;display:block;transform-origin:50% 90%}
+.cl{position:absolute;font-size:44px;line-height:1;left:0;animation:drift 40s linear infinite}
+.fx{position:fixed;z-index:60;pointer-events:none;line-height:1}
+@media (prefers-reduced-motion:reduce){html:not(.mo) *,html:not(.mo) *::before,html:not(.mo) *::after{animation:none!important;transition:none!important}}
+html.nomo *,html.nomo *::before,html.nomo *::after{animation:none!important;transition:none!important}
+</style>
