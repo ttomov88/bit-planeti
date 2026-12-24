@@ -1,0 +1,269 @@
+Весела Коледа!|Frohe Weihnachten!|Merry Christmas!
+Здравей!|Hallo!|Hello!
+Аз съм Бит.|Ich bin Bit.|I am Bit.
+Избери планета!|Wähle einen Planeten!|Choose a planet!
+Тук учим какво е компютър и как да го управляваме.|Hier lernen wir, was ein Computer ist und wie man ihn bedient.|Here we learn what a computer is and how to use it.
+Тук говорим, четем и пишем на три езика.|Hier sprechen, lesen und schreiben wir in drei Sprachen.|Here we speak, read and write in three languages.
+Тук броим, смятаме и пазаруваме.|Hier zählen, rechnen und kaufen wir ein.|Here we count, do sums and go shopping.
+Тук пътуваме из България и по света.|Hier reisen wir durch Bulgarien und um die Welt.|Here we travel around Bulgaria and the world.
+Тук мислим като програмисти.|Hier denken wir wie Programmierer.|Here we think like programmers.
+Тук откриваме как работи светът.|Hier entdecken wir, wie die Welt funktioniert.|Here we discover how the world works.
+Тук са въпросите за големи откриватели.|Hier sind die Fragen für große Entdecker.|Here are the questions for great explorers.
+Тук са бързите игри.|Hier sind die schnellen Spiele.|Here are the fast games.
+Готов ли си?|Bist du bereit?|Are you ready?
+Ахой, пирате!|Ahoi, Pirat!|Ahoy, pirate!
+Сложи превръзката и пусни кораба.|Setz die Augenklappe auf und lass das Schiff losfahren.|Put on your eye patch and set the ship sailing.
+Събирай звезди и ме облечи!|Sammle Sterne und zieh mich an!|Collect stars and dress me up!
+Хвани всяка част и я премести на нейното място.|Nimm jedes Teil und zieh es an seinen Platz.|Pick up each part and move it to its place.
+Сега да надникнем вътре в кутията!|Jetzt schauen wir in das Gehäuse hinein!|Now let's look inside the case!
+Сложи всяка част на мястото ѝ.|Leg jedes Teil an seinen Platz.|Put each part in its place.
+Компютърът е готов.|Der Computer ist fertig.|The computer is ready.
+Натисни копчето, за да го включиш!|Drück den Knopf, um ihn einzuschalten!|Press the button to turn it on!
+Пукни всички балони!|Lass alle Ballons platzen!|Pop all the balloons!
+Кликни веднъж на всеки.|Klick jeden einmal an.|Click each one once.
+Отвори подаръците с двоен клик: два бързи клика един след друг.|Öffne die Geschenke mit einem Doppelklick: zwei schnelle Klicks hintereinander.|Open the presents with a double click: two quick clicks in a row.
+Нахрани животните!|Füttere die Tiere!|Feed the animals!
+Хвани храната и я занеси, без да пускаш.|Nimm das Futter und trag es hin, ohne loszulassen.|Pick up the food and carry it without letting go.
+Котката се е скрила най-долу.|Die Katze hat sich ganz unten versteckt.|The cat is hiding at the very bottom.
+Завърти колелцето или плъзни с пръст надолу.|Dreh das Mausrad oder wische mit dem Finger nach unten.|Turn the wheel or scroll down with your finger.
+Натисни интервала.|Drück die Leertaste.|Press the space bar.
+Той е най-дългият клавиш.|Sie ist die längste Taste.|It is the longest key.
+Ракетата ще излети!|Die Rakete fliegt gleich los!|The rocket will take off!
+Излетя!|Sie ist gestartet!|It took off!
+Интервалът прави празно място между думите.|Die Leertaste macht Platz zwischen den Wörtern.|The space bar makes a gap between words.
+Заведи Бит до звездата със стрелките.|Bring Bit mit den Pfeiltasten zum Stern.|Take Bit to the star with the arrow keys.
+Опа, има излишни букви!|Hoppla, da sind zu viele Buchstaben!|Oops, there are too many letters!
+Изтрий ги с клавиша за изтриване, за да остане КОТКА.|Lösche sie mit der Löschtaste, damit das richtige Wort bleibt.|Delete them with the backspace key so the right word is left.
+Той е горе вдясно.|Sie ist oben rechts.|It is at the top right.
+Натисни клавиша за въвеждане, за да отвориш вратата.|Drück die Eingabetaste, um die Tür zu öffnen.|Press the enter key to open the door.
+Той е големият клавиш вдясно.|Sie ist die große Taste rechts.|It is the big key on the right.
+Отвори се!|Sie ist offen!|It opened!
+Този клавиш значи: готово, давай!|Diese Taste bedeutet: fertig, los!|This key means: done, go!
+Поща, апликация.|Post, eine App.|Mail, an app.
+Къде да отиде?|Wohin gehört das?|Where does it go?
+Камера.|Die Kamera.|The camera.
+Музика, апликация.|Musik, eine App.|Music, an app.
+Слушалки.|Die Kopfhörer.|The headphones.
+Калкулатор, апликация.|Taschenrechner, eine App.|Calculator, an app.
+Мишка.|Die Maus.|The mouse.
+Монитор.|Der Monitor.|The monitor.
+Рисуване, апликация.|Malen, eine App.|Drawing, an app.
+Принтер.|Der Drucker.|The printer.
+Игра шах, апликация.|Schachspiel, eine App.|Chess game, an app.
+Карта, апликация.|Landkarte, eine App.|Map, an app.
+Клавиатура.|Die Tastatur.|The keyboard.
+Искам да свиря, но нямам такава програма.|Ich möchte Musik machen, aber ich habe kein Programm dafür.|I want to play music, but I don't have a program for it.
+Искам да танцувам, но нямам такава програма.|Ich möchte tanzen, aber ich habe kein Programm dafür.|I want to dance, but I don't have a program for it.
+Искам да летя, но нямам такава програма.|Ich möchte fliegen, aber ich habe kein Programm dafür.|I want to fly, but I don't have a program for it.
+Искам да смятам, но нямам такава програма.|Ich möchte rechnen, aber ich habe kein Programm dafür.|I want to do sums, but I don't have a program for it.
+Искам да рисувам, но нямам такава програма.|Ich möchte malen, aber ich habe kein Programm dafür.|I want to draw, but I don't have a program for it.
+Коя да инсталираш?|Welches installierst du?|Which one will you install?
+Инсталирам…|Ich installiere.|Installing.
+Отвори „Рисуване“ с двоен клик.|Öffne das Malprogramm mit einem Doppelklick.|Open the drawing app with a double click.
+Непознат пише: Искаш ли да се видим?|Ein Fremder schreibt: Wollen wir uns treffen?|A stranger writes: Do you want to meet?
+Какво ще направиш?|Was machst du?|What will you do?
+Видя нещо страшно на екрана.|Du hast etwas Gruseliges auf dem Bildschirm gesehen.|You saw something scary on the screen.
+Добре е да затвориш, но кажи и на мама или татко.|Schließen ist gut, aber sag es auch Mama oder Papa.|Closing it is good, but tell Mum or Dad too.
+Не си виновен.|Du bist nicht schuld.|It is not your fault.
+Просто извикай мама или татко.|Ruf einfach Mama oder Papa.|Just call Mum or Dad.
+Да пусна ли музиката?|Soll ich die Musik anmachen?|Shall I play the music?
+За непознати винаги казваме на мама или татко.|Von Fremden erzählen wir immer Mama oder Papa.|We always tell Mum or Dad about strangers.
+ЧЕСТИТО!|Glückwunsch!|Congratulations!
+Спечели таблет!|Du hast ein Tablet gewonnen!|You won a tablet!
+Натисни тук!|Klick hier!|Click here!
+Никой не подарява таблети с прозорче.|Niemand verschenkt Tablets in einem kleinen Fenster.|Nobody gives away tablets in a pop-up window.
+Това е уловка.|Das ist ein Trick.|It is a trick.
+Браво!|Bravo!|Well done!
+Следващо ниво?|Nächste Stufe?|Next level?
+Играта свърши.|Das Spiel ist zu Ende.|The game is over.
+Да играем пак?|Spielen wir noch einmal?|Shall we play again?
+Винаги може да попиташ.|Du kannst immer fragen.|You can always ask.
+Това е въпрос от играта.|Das ist eine Frage aus dem Spiel.|This is a question from the game.
+Можеш спокойно да кликнеш.|Du kannst ruhig klicken.|It is safe to click.
+Как се казваш и къде живееш?|Wie heißt du und wo wohnst du?|What is your name and where do you live?
+Да включа ли камерата?|Soll ich die Kamera einschalten?|Shall I turn on the camera?
+За камерата винаги питаме мама или татко.|Bei der Kamera fragen wir immer Mama oder Papa.|We always ask Mum or Dad about the camera.
+Няма страшно, това е безопасно.|Keine Angst, das ist sicher.|Don't worry, this is safe.
+Опитай пак.|Versuch es noch einmal.|Try again.
+Да запазя ли рисунката ти?|Soll ich dein Bild speichern?|Shall I save your drawing?
+Това е безопасно.|Das ist sicher.|This is safe.
+Това струва истински пари.|Das kostet echtes Geld.|This costs real money.
+Без мама или татко не купуваме.|Ohne Mama oder Papa kaufen wir nichts.|We don't buy anything without Mum or Dad.
+Да!|Ja!|Yes!
+Така рисунката няма да се изгуби.|So geht das Bild nicht verloren.|That way the drawing won't get lost.
+Името и адресът са тайна.|Name und Adresse sind geheim.|Your name and address are secret.
+Не ги пишем на непознати.|Wir schreiben sie keinen Fremden.|We don't write them to strangers.
+Компютърът има ВИРУС!|Der Computer hat einen Virus!|The computer has a virus!
+Изтегли бързо!|Schnell herunterladen!|Download quickly!
+Който те плаши и кара да бързаш, обикновено лъже.|Wer dir Angst macht und dich drängt, lügt meistens.|Someone who scares you and rushes you is usually lying.
+Напиши паролата на татко.|Schreib Papas Passwort.|Type Dad's password.
+Това е част от играта.|Das gehört zum Spiel.|This is part of the game.
+Кликай смело!|Klick ruhig!|Go ahead and click!
+Паролите са тайна.|Passwörter sind geheim.|Passwords are secret.
+Викаме мама или татко.|Wir rufen Mama oder Papa.|We call Mum or Dad.
+Купи 100 диаманта за 9,99 €.|Kauf hundert Diamanten für neun Euro neunundneunzig.|Buy one hundred diamonds for nine euros ninety-nine.
+Трябват още.|Es fehlen noch welche.|You need more.
+Преброй кръгчетата.|Zähl die Kreise.|Count the circles.
+Може да ползваш пръстите си.|Du darfst deine Finger benutzen.|You can use your fingers.
+Сложи точно толкова пари.|Leg genau so viel Geld hin.|Put down exactly that much money.
+Колко е часът?|Wie spät ist es?|What time is it?
+Късата синя стрелка показва часа.|Der kurze blaue Zeiger zeigt die Stunde.|The short blue hand shows the hour.
+Първо виж късата синя стрелка.|Schau zuerst auf den kurzen blauen Zeiger.|Look at the short blue hand first.
+Да, един часът.|Ja, ein Uhr.|Yes, one o'clock.
+Къде са повече?|Wo sind mehr?|Where are there more?
+Къде са по-малко?|Wo sind weniger?|Where are there fewer?
+Почти!|Fast!|Almost!
+Кое число е най-голямо?|Welche Zahl ist die größte?|Which number is the biggest?
+Кое число е най-малко?|Welche Zahl ist die kleinste?|Which number is the smallest?
+Подреди планетите.|Ordne die Planeten.|Put the planets in order.
+Коя е най-близо до Слънцето?|Welcher ist der Sonne am nächsten?|Which one is closest to the Sun?
+Започва с Мер…|Er beginnt mit Mer.|It starts with Mer.
+Меркурий|Merkur|Mercury
+Венера|Venus|Venus
+Земя|Erde|Earth
+Марс|Mars|Mars
+Юпитер|Jupiter|Jupiter
+Сатурн|Saturn|Saturn
+Уран|Uranus|Uranus
+Нептун|Neptun|Neptune
+Ние живеем на третата планета: Земя!|Wir leben auf dem dritten Planeten: der Erde!|We live on the third planet: Earth!
+Картофът: плува или потъва?|Die Kartoffel: Schwimmt sie oder geht sie unter?|The potato: does it float or sink?
+Ледът: плува или потъва?|Das Eis: Schwimmt es oder geht es unter?|The ice: does it float or sink?
+Топката: плува или потъва?|Der Ball: Schwimmt er oder geht er unter?|The ball: does it float or sink?
+Патето: плува или потъва?|Die Ente: Schwimmt sie oder geht sie unter?|The duck: does it float or sink?
+Болтът: плува или потъва?|Die Schraube: Schwimmt sie oder geht sie unter?|The bolt: does it float or sink?
+Металната лъжица: плува или потъва?|Der Metalllöffel: Schwimmt er oder geht er unter?|The metal spoon: does it float or sink?
+Ябълката: плува или потъва?|Der Apfel: Schwimmt er oder geht er unter?|The apple: does it float or sink?
+Ключът: плува или потъва?|Der Schlüssel: Schwimmt er oder geht er unter?|The key: does it float or sink?
+Котвата: плува или потъва?|Der Anker: Schwimmt er oder geht er unter?|The anchor: does it float or sink?
+Сухото листо: плува или потъва?|Das trockene Blatt: Schwimmt es oder geht es unter?|The dry leaf: does it float or sink?
+Помисли пак: има ли въздух вътре, тежко ли е?|Denk noch einmal nach: Ist Luft drin, ist es schwer?|Think again: is there air inside, is it heavy?
+Ледът плува.|Das Eis schwimmt.|The ice floats.
+Ледът е малко по-лек от водата.|Eis ist ein bisschen leichter als Wasser.|Ice is a little lighter than water.
+Патето плува.|Die Ente schwimmt.|The duck floats.
+Перата му пазят въздух.|Ihre Federn halten Luft fest.|Its feathers hold air.
+Болтът потъва.|Die Schraube geht unter.|The bolt sinks.
+Той е от метал.|Sie ist aus Metall.|It is made of metal.
+Топката плува.|Der Ball schwimmt.|The ball floats.
+В нея има въздух.|Darin ist Luft.|There is air inside it.
+Металната лъжица потъва.|Der Metalllöffel geht unter.|The metal spoon sinks.
+Металът е тежък за размера си.|Metall ist schwer für seine Größe.|Metal is heavy for its size.
+Картофът потъва.|Die Kartoffel geht unter.|The potato sinks.
+Той е малко по-тежък от водата.|Sie ist ein bisschen schwerer als Wasser.|It is a little heavier than water.
+Ключът потъва.|Der Schlüssel geht unter.|The key sinks.
+Той е от метал и е тежък за размера си.|Er ist aus Metall und schwer für seine Größe.|It is made of metal and heavy for its size.
+Сухото листо плува.|Das trockene Blatt schwimmt.|The dry leaf floats.
+То е много леко.|Es ist sehr leicht.|It is very light.
+Ябълката плува.|Der Apfel schwimmt.|The apple floats.
+Котвата потъва.|Der Anker geht unter.|The anchor sinks.
+Затова държи кораба на място.|Deshalb hält er das Schiff fest.|That is why it holds the ship in place.
+Шейна.|Der Schlitten.|A sledge.
+Кой сезон е?|Welche Jahreszeit ist das?|Which season is it?
+Грозде.|Die Weintrauben.|Grapes.
+Великден.|Ostern.|Easter.
+Първият учебен ден.|Der erste Schultag.|The first day of school.
+Слънчоглед.|Die Sonnenblume.|A sunflower.
+Жълти листа.|Gelbe Blätter.|Yellow leaves.
+Диня.|Die Wassermelone.|A watermelon.
+Първите пеперуди.|Die ersten Schmetterlinge.|The first butterflies.
+Коледа.|Weihnachten.|Christmas.
+Снежен човек.|Der Schneemann.|A snowman.
+Плаж.|Der Strand.|The beach.
+Лалета.|Die Tulpen.|Tulips.
+Покажи къде е…|Zeig mir, wo es ist.|Show me where it is.
+Реши задачата.|Löse die Aufgabe.|Solve the problem.
+Не бързай.|Lass dir Zeit.|Take your time.
+Сметни пак.|Rechne noch einmal.|Work it out again.
+Точно!|Genau!|Exactly!
+Ти си шампион!|Du bist ein Champion!|You are a champion!
+Завърти жиците, за да свържеш батерията, ключа и крушката в кръг.|Dreh die Kabel, um Batterie, Schalter und Lampe im Kreis zu verbinden.|Turn the wires to connect the battery, the switch and the bulb in a ring.
+Кръгът е затворен!|Der Kreis ist geschlossen!|The circuit is closed!
+Сега включи ключа.|Jetzt schalte den Schalter ein.|Now turn on the switch.
+Токът обикаля само когато кръгът е затворен.|Der Strom fließt nur, wenn der Kreis geschlossen ist.|Electricity only flows when the circuit is closed.
+Батерията бута тока по жиците, а крушката свети.|Die Batterie schiebt den Strom durch die Kabel und die Lampe leuchtet.|The battery pushes electricity through the wires and the bulb lights up.
+Кой предмет ще пропусне тока и ще светне крушката?|Welcher Gegenstand leitet den Strom, sodass die Lampe leuchtet?|Which object lets electricity through and lights the bulb?
+Не светна.|Sie leuchtet nicht.|It did not light up.
+Светна!|Sie leuchtet!|It lit up!
+Металите пропускат тока.|Metalle leiten den Strom.|Metals let electricity through.
+Правим опити само с батерия, никога с контакта!|Wir experimentieren nur mit Batterien, niemals mit der Steckdose!|We only experiment with batteries, never with the wall socket!
+Това е чорап и не пропуска тока.|Das ist eine Socke. Sie leitet keinen Strom.|This is a sock. It does not let electricity through.
+Това е балон и не пропуска тока.|Das ist ein Luftballon. Er leitet keinen Strom.|This is a balloon. It does not let electricity through.
+Това е гумен чехъл и не пропуска тока.|Das ist eine Gummisandale. Sie leitet keinen Strom.|This is a rubber sandal. It does not let electricity through.
+Това е книга и не пропуска тока.|Das ist ein Buch. Es leitet keinen Strom.|This is a book. It does not let electricity through.
+Това е мече и не пропуска тока.|Das ist ein Teddybär. Er leitet keinen Strom.|This is a teddy bear. It does not let electricity through.
+Това е восъчен пастел и не пропуска тока.|Das ist ein Wachsmalstift. Er leitet keinen Strom.|This is a wax crayon. It does not let electricity through.
+Това е прежда и не пропуска тока.|Das ist Wolle. Sie leitet keinen Strom.|This is yarn. It does not let electricity through.
+Точно така!|Genau so!|That's right!
+Супер!|Super!|Super!
+Страхотно!|Großartig!|Great!
+Спечели една звезда|Du hast einen Stern gewonnen!|You won one star!
+Спечели 2 звезди|Du hast zwei Sterne gewonnen!|You won two stars!
+Спечели 3 звезди|Du hast drei Sterne gewonnen!|You won three stars!
+Мониторът ни показва картини.|Der Monitor zeigt uns Bilder.|The monitor shows us pictures.
+Той е като прозорец.|Er ist wie ein Fenster.|It is like a window.
+Готово!|Fertig!|Done!
+Опитай другаде.|Versuch es woanders.|Try somewhere else.
+Тук е мястото за: Монитор.|Hier gehört der Monitor hin.|This is the place for the monitor.
+Тук е мястото за: Кутия.|Hier gehört das Gehäuse hin.|This is the place for the case.
+Тук е мястото за: Клавиатура.|Hier gehört die Tastatur hin.|This is the place for the keyboard.
+Тук е мястото за: Мишка.|Hier gehört die Maus hin.|This is the place for the mouse.
+Тук е мястото за: Процесор.|Hier gehört der Prozessor hin.|This is the place for the processor.
+Тук е мястото за: Памет.|Hier gehört der Speicher hin.|This is the place for the memory.
+Тук е мястото за: Диск.|Hier gehört die Festplatte hin.|This is the place for the disk.
+Тук е мястото за: Захранване.|Hier gehört das Netzteil hin.|This is the place for the power supply.
+В кутията са всички важни части.|Im Gehäuse sind alle wichtigen Teile.|All the important parts are inside the case.
+С клавиатурата пишем букви и числа.|Mit der Tastatur schreiben wir Buchstaben und Zahlen.|We type letters and numbers with the keyboard.
+С мишката посочваме и кликаме.|Mit der Maus zeigen und klicken wir.|We point and click with the mouse.
+Процесорът е мозъкът на компютъра.|Der Prozessor ist das Gehirn des Computers.|The processor is the brain of the computer.
+Той мисли и смята.|Er denkt und rechnet.|It thinks and calculates.
+Паметта е като бюро.|Der Arbeitsspeicher ist wie ein Schreibtisch.|The memory is like a desk.
+На нея стои това, с което работим сега.|Darauf liegt, womit wir gerade arbeiten.|It holds what we are working on right now.
+Дискът е като шкаф.|Die Festplatte ist wie ein Schrank.|The disk is like a cupboard.
+Той пази рисунките и игрите, дори когато компютърът спи.|Sie bewahrt die Bilder und Spiele auf, auch wenn der Computer schläft.|It keeps the drawings and games even when the computer is asleep.
+Захранването дава ток на всички части.|Das Netzteil gibt allen Teilen Strom.|The power supply gives electricity to all the parts.
+Нарисувай нещо!|Mal etwas!|Draw something!
+Натисни „Запази“, за да не се изгуби рисунката.|Drück auf Speichern, damit das Bild nicht verloren geht.|Press save so the drawing doesn't get lost.
+Затвори прозореца с червеното хиксче.|Schließ das Fenster mit dem roten Kreuz.|Close the window with the red cross.
+Рисунката е в папката.|Das Bild ist im Ordner.|The drawing is in the folder.
+Отвори я с двоен клик.|Öffne ihn mit einem Doppelklick.|Open it with a double click.
+Ето я!|Da ist es!|There it is!
+Отвори рисунката с двоен клик.|Öffne das Bild mit einem Doppelklick.|Open the drawing with a double click.
+Чакай!|Warte!|Wait!
+Първо нарисувай и запази.|Mal zuerst und speichere dann.|Draw first and then save.
+В кошчето отиват нещата, които не ни трябват.|In den Papierkorb kommen Dinge, die wir nicht brauchen.|Things we don't need go into the bin.
+Сега е празно.|Jetzt ist er leer.|It is empty now.
+Първо нарисувай нещо.|Mal zuerst etwas.|Draw something first.
+Още малко по-бързо: клик-клик!|Noch ein bisschen schneller: klick, klick!|A little faster: click, click!
+Отвори, нарисува, запази, затвори и намери.|Du hast geöffnet, gemalt, gespeichert, geschlossen und gefunden.|You opened, drew, saved, closed and found it.
+Истински компютърен майстор!|Ein echter Computermeister!|A real computer master!
+Това се казва клик.|Das nennt man einen Klick.|That is called a click.
+Ти знаеш двойния клик!|Du kannst den Doppelklick!|You know the double click!
+То не яде това.|Das frisst es nicht.|It doesn't eat that.
+Опитай с друга храна.|Versuch es mit anderem Futter.|Try some other food.
+Това се казва влачене.|Das nennt man Ziehen.|That is called dragging.
+Намери я!|Du hast sie gefunden!|You found it!
+Това се казва скролване.|Das nennt man Scrollen.|That is called scrolling.
+Стигна!|Du bist da!|You made it!
+Стрелките ни движат.|Die Pfeiltasten bewegen uns.|The arrow keys move us.
+Този клавиш трие последната буква.|Diese Taste löscht den letzten Buchstaben.|This key deletes the last letter.
+Ура!|Hurra!|Hooray!
+Частите, които пипаме, се казват хардуер.|Die Teile, die wir anfassen können, heißen Hardware.|The parts we can touch are called hardware.
+А програмите вътре са софтуер.|Und die Programme darin sind Software.|And the programs inside are software.
+Сега пусни програмата.|Jetzt starte das Programm.|Now start the program.
+Вече мога!|Jetzt kann ich es!|Now I can!
+Без програма роботът не знае какво да прави.|Ohne Programm weiß der Roboter nicht, was er tun soll.|Without a program the robot doesn't know what to do.
+Тази програма танцува.|Dieses Programm tanzt.|This program dances.
+Тази програма свири.|Dieses Programm macht Musik.|This program plays music.
+Тази програма рисува.|Dieses Programm malt.|This program draws.
+Тази програма лети.|Dieses Programm fliegt.|This program flies.
+Тази програма смята.|Dieses Programm rechnet.|This program does sums.
+Трябва ни друга.|Wir brauchen ein anderes.|We need a different one.
+Помисли: можеш ли да го хванеш с ръка?|Überleg mal: Kannst du es mit der Hand anfassen?|Think: can you touch it with your hand?
+Това е апликация.|Das ist eine App.|This is an app.
+Тя живее вътре в компютъра.|Sie lebt im Computer.|It lives inside the computer.
+Това е хардуер.|Das ist Hardware.|This is hardware.
+Това е софтуер.|Das ist Software.|This is software.
+Излитаме!|Wir starten!|We have lift-off!
+Малко са много, махни няколко.|Das sind zu viele, nimm ein paar weg.|That is too many, take some away.
+Това е повече, вземи си нещо обратно.|Das ist zu viel, nimm etwas zurück.|That is too much, take something back.
+Благодаря за покупката.|Danke für deinen Einkauf.|Thank you for shopping.

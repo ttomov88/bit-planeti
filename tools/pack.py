@@ -1,23 +1,28 @@
-import json,hashlib,subprocess,numpy as np,os
+"""Пакети: 0 = немски/английски думи, следват немските реплики (в страницата), после английските (отделни файлове)."""
+import json,hashlib,subprocess,numpy as np,os,base64,glob
 import soundfile as sf
 from concurrent.futures import ThreadPoolExecutor as P
-d=json.load(open('phr.json'));A='/home/claude/app/'
-def enc(k):
-    x,sr=sf.read('out/'+hashlib.md5(k.encode()).hexdigest()+'.wav',dtype='float32')
-    i=np.where(np.abs(x)>.012)[0];x=x[max(0,i[0]-int(.03*sr)):i[-1]+int(.1*sr)]
-    r=np.sqrt((x[np.abs(x)>.02]**2).mean());x=np.clip(x*min(.12/r,.97/np.abs(x).max()),-1,1)
-    n=int(.02*sr);x[-n:]*=np.linspace(1,0,n)
-    return len(x)/sr,subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-ar','24000','-b:a','32k','-write_xing','0','-id3v2_version','0','-f','mp3','-'],input=x.astype('float32').tobytes(),capture_output=True,check=True).stdout
-d={k:v for k,v in d.items() if not k.startswith('bg')}
-order=['map','comp','lang','math','geo','logic','sci','eye']
-ks=sorted(d,key=lambda k:(order.index(d[k]) if d[k] in order else 99,d[k]))
-with P(3) as p:R=list(p.map(enc,ks))
-packs=[bytearray()];I={}
-for k,(s,b) in zip(ks,R):
-    if len(packs[-1])>900000:packs.append(bytearray())
-    I[k]=[len(packs)-1,len(packs[-1]),len(b)];packs[-1]+=b
-import base64,glob
-for f in glob.glob(A+'voice*'):os.remove(f)
-T=lambda i,s:f'<script type="text/plain" id="{i}">{s}</script>\n'
-open(A+'voice.html','w').write(T('voice-index',json.dumps({'n':len(packs),'k':I},ensure_ascii=False,separators=(',',':')))+''.join(T(f'voice-{i}',base64.b64encode(bytes(b)).decode()) for i,b in enumerate(packs))+'<i hidden></i>\n')
-print(len(packs),sum(map(len,packs))/1e6,'MB',round(sum(s for s,_ in R)/60,1),'min')
+A='/home/claude/bit-planeti/';h=lambda s:hashlib.md5(s.encode()).hexdigest()+'.wav'
+d=json.load(open('phr.json'));T=json.load(open('tr/tr.json'));J=[(k,'out/'+h(k),0) for k in d if not k.startswith('bg')]
+for w,l in enumerate(('de','en')):J+=[(l+':'+k,'outt/'+h(l+':'+v[w]),w+1) for k,v in T.items()]
+def enc(j):
+    x,sr=sf.read(j[1],dtype='float32');i=np.where(np.abs(x)>.012)[0];x=x[max(0,i[0]-int(.03*sr)):i[-1]+int(.1*sr)]
+    r=np.sqrt((x[np.abs(x)>.02]**2).mean());x=np.clip(x*min(.12/r,.97/np.abs(x).max()),-1,1);n=int(.02*sr);x[-n:]*=np.linspace(1,0,n)
+    return subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-ar','24000','-b:a','32k','-write_xing','0','-id3v2_version','0','-f','mp3','-'],input=x.astype('float32').tobytes(),capture_output=True,check=True).stdout
+F=sorted({j[1] for j in J})
+with P(3) as p:B=dict(zip(F,p.map(lambda f:enc((0,f)),F)))
+packs=[];I={};ext={};seen={}
+for g in range(3):
+    packs.append(bytearray())
+    for k,f,w in J:
+        if w!=g:continue
+        if f in seen and seen[f][3]==g:I[k]=seen[f][:3];continue
+        if len(packs[-1])>1_000_000:packs.append(bytearray())
+        I[k]=[len(packs)-1,len(packs[-1]),len(B[f])];seen[f]=I[k]+[g];packs[-1]+=B[f]
+        if g==2:ext[len(packs)-1]=1
+for f in glob.glob(A+'voice-en-*.js'):os.remove(f)
+b64=[base64.b64encode(bytes(b)).decode() for b in packs];E={}
+for n,i in enumerate(sorted(ext)):E[i]=f'voice-en-{n}.js';open(A+E[i],'w').write(f'VOICE_PACKS[{i}]="{b64[i]}";\n')
+S=lambda i,s:f'<script type="text/plain" id="{i}">{s}</script>\n'
+open(A+'voice/voice.html','w').write(S('voice-index',json.dumps({'n':len(packs),'k':I,'ext':E},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c'))+''.join(S(f'voice-{i}',b) for i,b in enumerate(b64) if i not in ext)+'<i hidden></i>\n')
+print(len(I),[len(b)//1000 for b in packs],E)
