@@ -4,12 +4,12 @@ const rnd=n=>Math.floor(Math.random()*n),shuf=a=>{a=[...a];for(let i=a.length-1;
 const others=(a,x,n)=>shuf(a.filter(y=>y!==x)).slice(0,n);
 const pad=n=>String(n).padStart(2,'0');
 // ---------- запазване (тук после влиза Supabase) ----------
-const KEY='bit-planeti-v1',st={stars:0,g:{},pics:[],eye:{min:30,size:2,run:null},snd:true,rate:.85,look:{c:0,h:0},mo:'auto',dif:{},mus:true,vl:'de'};
+const KEY='bit-planeti-v1',st={stars:0,g:{},pics:[],eye:{min:30,size:2,run:null},snd:true,rate:.85,look:{c:0,h:0},mo:'auto',dif:{},mus:true,vl:'de',ui:'bg'};
 // Чете запазеното поле по поле: повредена или стара стойност отстъпва на тази по подразбиране.
 const load=()=>{let s;try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(!s||typeof s!='object'||Array.isArray(s))return;const ob=o=>o&&typeof o=='object'&&!Array.isArray(o)?o:{},int=(v,a,b,d)=>Number.isInteger(v)&&v>=a&&v<=b?v:d,cnt=v=>int(v,0,1e6,0);
  st.stars=cnt(s.stars);for(const[k,v]of Object.entries(ob(s.g))){const o=ob(v);st.g[k]={lv:int(o.lv,1,3,1),best:int(o.best,0,3,0),n:cnt(o.n),err:cnt(o.err)}}for(const[k,v]of Object.entries(ob(s.dif)))st.dif[k]=int(v,0,3,0);
  st.pics=(Array.isArray(s.pics)?s.pics:[]).filter(u=>typeof u=='string'&&/^data:image\/jpeg;base64,[\w+/=]+$/.test(u)).slice(0,6);const e=ob(s.eye),r=ob(e.run);st.eye={min:int(e.min,5,360,30),size:int(e.size,1,3,2),run:r.tot>0&&r.left>0&&r.left<=r.tot&&r.t>0?{tot:r.tot,left:r.left,t:r.t,on:!!r.on}:null};
- st.snd=s.snd!==false;st.mus=s.mus!==false;st.vl=['de','en',''].includes(s.vl)?s.vl:'de';st.rate=s.rate===.7?.7:.85;const l=ob(s.look);st.look={c:int(l.c,0,4,0),h:int(l.h,0,3,0)};st.mo=['auto','on','off'].includes(s.mo)?s.mo:'auto'};
+ st.snd=s.snd!==false;st.mus=s.mus!==false;st.vl=['de','en',''].includes(s.vl)?s.vl:'de';st.ui=['bg','de','en'].includes(s.ui)?s.ui:'bg';st.rate=s.rate===.7?.7:.85;const l=ob(s.look);st.look={c:int(l.c,0,4,0),h:int(l.h,0,3,0)};st.mo=['auto','on','off'].includes(s.mo)?s.mo:'auto'};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
 load();save();// записът веднага изчиства полета, които вече не се ползват
 const gs=id=>st.g[id]||(st.g[id]={lv:1,best:0,n:0,err:0});
@@ -39,12 +39,21 @@ const RATE={'0.7':.88,'0.85':1,'1':1.1};
 let vBusy=0,voN,quietAt=0;const speaking=()=>vBusy===vTok&&vBusy>0;
 const duck=on=>{try{out().gain.setTargetAtTime(st.snd?(on?.22:1):0,ac.currentTime,.06)}catch(e){}};
 const voOut=()=>{const a=actx();out();if(!voN){voN=a.createGain();voN.gain.value=1.25;voN.connect(limN)}return voN};
-const trKey=p=>st.vl&&TR[p]?st.vl+':'+p:'';
-const TRX=t=>st.vl?segs(t).filter(x=>x[0]!='bg'||trKey(x[1])).map(([l,p])=>l=='bg'?TR[p][st.vl=='de'?0:1]:p).join(' ').replace(/ (?=[.,!?])/g,''):'';
-const hasTR=t=>!!st.vl&&segs(t).some(x=>x[0]=='bg'&&trKey(x[1]));
+// Език на приложението. Кодът е написан на български; L() и наблюдателят по-долу превеждат видимия текст.
+const vlang=()=>st.vl?(st.ui=='bg'?st.vl:st.ui):'',ix=()=>st.ui=='de'?0:1,CYR=/[А-Яа-я]/;
+const Lc=new Map();const trl=t=>{t=String(t);if(st.ui=='bg'||!CYR.test(t))return t;const key=st.ui+t;if(Lc.has(key))return Lc.get(key);const s=t.trim();let r=(UI[s]||TR[s]||[])[ix()];
+ if(r===undefined)for(const[re,de,en]of UIR){const m=s.match(re);if(m){r=(st.ui=='de'?de:en).replace(/\$(\d)/g,(_,n)=>trl(m[n]));break}}
+ if(r===undefined&&s){const q=segs(s);if(q.length>1||q[0]&&q[0][1]!=s)r=q.map(([l,p])=>l=='bg'?trl(p):p).join(' ').replace(/ (?=[.,!?])/g,'')}
+ r=r===undefined?t:t.replace(s,()=>r);if(Lc.size>3000)Lc.clear();Lc.set(key,r);Lc.set(st.ui+r,r);return r};
+const trNode=n=>{if(n.nodeType==3){const p=n.parentElement;if(p&&!/^(SCRIPT|STYLE)$/.test(p.tagName)&&!p.closest('[data-raw]')&&CYR.test(n.data)){const r=trl(n.data);if(r!==n.data)n.data=r}}else if(n.nodeType==1&&!/^(SCRIPT|STYLE)$/.test(n.tagName)){for(const a of['aria-label','alt','placeholder']){const v=n.getAttribute(a);if(v&&CYR.test(v)&&!n.closest('[data-raw]')){const r=trl(v);if(r!==v)n.setAttribute(a,r)}}n.childNodes.forEach(trNode)}};
+new MutationObserver(M=>{if(st.ui=='bg')return;for(const m of M)m.type=='characterData'?trNode(m.target):m.addedNodes.forEach(trNode)}).observe(document.documentElement,{childList:true,subtree:true,characterData:true});
+const uiLang=()=>{document.documentElement.lang=st.ui;document.title=trl('Бит и планетите')};
+const trKey=p=>vlang()&&TR[p]?vlang()+':'+p:'';
+const TRX=t=>vlang()?segs(t).filter(x=>x[0]!='bg'||trKey(x[1])).map(([l,p])=>l=='bg'?TR[p][vlang()=='de'?0:1]:p).join(' ').replace(/ (?=[.,!?])/g,''):'';
+const hasTR=t=>!!vlang()&&segs(t).some(x=>x[0]=='bg'&&trKey(x[1]));
 const playSeq=(keys,add)=>{if(!add)hush();if(VI&&VI.n)vErr='';const tok=vTok;vBusy=tok;vTail=vTail.then(async()=>{await vReady;const w=quietAt-performance.now();if(w>0)await new Promise(r=>setTimeout(r,w));for(const[k,txt,sl]of keys){if(tok!=vTok)return;const a=await clip(k);if(tok!=vTok)return;clearTimeout(say.m);mouth(1);duck(1);if(a)await new Promise(r=>{const s=vSrc=actx().createBufferSource();s.buffer=a;s.playbackRate.value=RATE[st.rate]||1;s.connect(voOut());s.onended=r;s.start()});else await viaSynth(txt,sl)}if(tok==vTok){vBusy=0;vSrc=null;mouth(0);duck(0)}}).catch(()=>{if(tok==vTok){vBusy=0;mouth(0);duck(0)}})};
 // say: български текст само се показва; немските и английските думи се чуват веднага. listen: преводът на репликата, при „Чуй“.
-let manual=false;const listen=t=>{const q=segs(t).flatMap(([l,p])=>l!='bg'?[[l+'|'+p,p,l]]:trKey(p)?[[trKey(p),TR[p][st.vl=='de'?0:1],st.vl]]:[]);if(!q.length)return;const x=$('#bubX');if(x){x.textContent=TRX(t);x.hidden=!x.textContent;x.lang=st.vl}playSeq(q)};
+let manual=false;const listen=t=>{const q=segs(t).flatMap(([l,p])=>l!='bg'?[[l+'|'+p,p,l]]:trKey(p)?[[trKey(p),TR[p][vlang()=='de'?0:1],vlang()]]:[]);if(!q.length)return;const x=$('#bubX');if(x){x.textContent=st.ui=='bg'?TRX(t):'';x.hidden=!x.textContent;x.lang=vlang()}playSeq(q)};
 const say=(t,l='bg',add)=>{if(!st.snd)return;if(manual&&l=='bg')return listen(t);if(!add)hush();if(l=='bg'&&t){mouth(1);clearTimeout(say.m);say.m=setTimeout(()=>speaking()||mouth(0),Math.min(3500,300+String(t).length*45))}const q=segs(t,l).filter(x=>x[0]!='bg');if(!q.length)return;const sb=$('#bSpk');if(sb)sb.hidden=false;playSeq(q.map(x=>[x[0]+'|'+x[1],x[1],x[0]]),true)};
 const mouth=on=>document.querySelectorAll('.gbar .bit,.host .bit').forEach(b=>b.classList.toggle('tk',!!on));
 document.addEventListener('pointerdown',()=>{try{actx()}catch(e){}},{capture:true});
@@ -153,4 +162,4 @@ function drags(c,items,targets,drop){let sel=null;const S=e=>{items.forEach(i=>i
   it.addEventListener('click',()=>{if(mv){mv=false;return}if(!it.dataset.done)S(sel===it?null:it)})});
  targets.forEach(t=>t.addEventListener('click',()=>{if(sel)tryDrop(sel,t)}))}
 const KBG=['явертъуиопшщ','асдфгхйклч','зьцжбнмю'],KLA=['qwertyuiop','asdfghjkl','zxcvbnm'];
-const kbd=(rows,f)=>{const d=document.createElement('div');d.className='kb';d.innerHTML=rows.map(r=>`<div>${[...r].map(k=>`<button class="key" data-k="${k}">${k.toUpperCase()}</button>`).join('')}</div>`).join('');d.onclick=e=>{const b=e.target.closest('.key');if(b)f(b.dataset.k)};return d};
+const kbd=(rows,f)=>{const d=document.createElement('div');d.className='kb';d.innerHTML=rows.map(r=>`<div>${[...r].map(k=>`<button class="key" data-k="${k}">${k=="ß"?"ß":k.toUpperCase()}</button>`).join('')}</div>`).join('');d.onclick=e=>{const b=e.target.closest('.key');if(b)f(b.dataset.k)};return d};

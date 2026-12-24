@@ -1,0 +1,125 @@
+Сглоби думата от сричките.|Setz das Wort aus den Silben zusammen.|Build the word from the syllables.
+Коя сричка е първа?|Welche Silbe kommt zuerst?|Which syllable comes first?
+Коя сричка е следваща?|Welche Silbe kommt als Nächstes?|Which syllable comes next?
+Прочети изречението и намери картинката.|Lies den Satz und finde das Bild.|Read the sentence and find the picture.
+Прочети още веднъж бавно.|Lies es noch einmal langsam.|Read it again slowly.
+Къде е кутията?|Wo ist die Kiste?|Where is the box?
+Прочети какво да направиш.|Lies, was du tun sollst.|Read what to do.
+Прочети пак бавно.|Lies noch einmal langsam.|Read again slowly.
+Коя буква липсва?|Welcher Buchstabe fehlt?|Which letter is missing?
+Кажи думата бавно.|Sag das Wort langsam.|Say the word slowly.
+Кой звук чуваш?|Welchen Laut hörst du?|Which sound do you hear?
+Напиши думата.|Schreib das Wort.|Write the word.
+Оцвети буквата с пръст или с мишка.|Mal den Buchstaben mit dem Finger oder der Maus aus.|Colour the letter with your finger or the mouse.
+Опитай да стоиш върху буквата.|Bleib auf dem Buchstaben.|Try to stay on the letter.
+Чуй думата и намери картинката.|Hör das Wort und finde das Bild.|Listen to the word and find the picture.
+Чуй думата още веднъж.|Hör das Wort noch einmal.|Listen to the word again.
+Прочети думата и намери картинката.|Lies das Wort und finde das Bild.|Read the word and find the picture.
+В коя къща живее думата?|In welchem Haus wohnt das Wort?|Which house does the word live in?
+Не е тази.|Nicht dieses.|Not this one.
+Опитай друга къща.|Versuch ein anderes Haus.|Try another house.
+Това е българска дума.|Das ist ein bulgarisches Wort.|This is a Bulgarian word.
+Това е немска дума.|Das ist ein deutsches Wort.|This is a German word.
+Това е английска дума.|Das ist ein englisches Wort.|This is an English word.
+Как звучи червената буква?|Wie klingt der rote Buchstabe?|How does the red letter sound?
+Едни букви изглеждат еднакво, а звучат различно.|Manche Buchstaben sehen gleich aus, klingen aber verschieden.|Some letters look the same but sound different.
+Кажи думата на глас.|Sag das Wort laut.|Say the word out loud.
+Клавиатурата пише на латиница.|Die Tastatur schreibt lateinische Buchstaben.|The keyboard is typing Latin letters.
+Помоли мама или татко да я сменят, или натисни буквите на екрана.|Bitte Mama oder Papa, sie umzustellen, oder drück die Buchstaben auf dem Bildschirm.|Ask Mum or Dad to change it, or press the letters on the screen.
+Варна е на брега на Черно море.|Warna liegt an der Küste des Schwarzen Meeres.|Varna is on the Black Sea coast.
+Бургас също е на Черно море.|Auch Burgas liegt am Schwarzen Meer.|Burgas is on the Black Sea too.
+София е столицата на България.|Sofia ist die Hauptstadt von Bulgarien.|Sofia is the capital of Bulgaria.
+Пловдив е град на хълмове и е много, много стар.|Plowdiw ist eine Stadt auf Hügeln und sehr, sehr alt.|Plovdiv is a city on hills and is very, very old.
+Видин е на Дунав.|Widin liegt an der Donau.|Vidin is on the Danube.
+Там има крепост.|Dort gibt es eine Festung.|There is a fortress there.
+Русе е на река Дунав.|Russe liegt an der Donau.|Ruse is on the river Danube.
+Плевен е в Северна България.|Plewen liegt in Nordbulgarien.|Pleven is in northern Bulgaria.
+Мусала е най-високият връх в България.|Musala ist der höchste Berg Bulgariens.|Musala is the highest mountain in Bulgaria.
+Стара Загора е в средата на Южна България.|Stara Sagora liegt mitten in Südbulgarien.|Stara Zagora is in the middle of southern Bulgaria.
+Опитай друг континент.|Versuch einen anderen Kontinent.|Try another continent.
+Къде се намира Айфеловата кула?|Wo steht der Eiffelturm?|Where is the Eiffel Tower?
+Айфеловата кула се намира в Европа.|Der Eiffelturm steht in Europa.|The Eiffel Tower is in Europe.
+Къде се намира България?|Wo liegt Bulgarien?|Where is Bulgaria?
+България се намира в Европа.|Bulgarien liegt in Europa.|Bulgaria is in Europe.
+Тук говорим български.|Hier sprechen wir Bulgarisch.|Here we speak Bulgarian.
+Там говорят немски:|Dort spricht man Deutsch:|They speak German there:
+И там говорят немски.|Auch dort spricht man Deutsch.|They speak German there too.
+Там говорят английски:|Dort spricht man Englisch:|They speak English there:
+Подреди стрелките, за да стигна до звездата.|Ordne die Pfeile, damit ich zum Stern komme.|Put the arrows in order so I can reach the star.
+После натисни Старт.|Dann drück auf Start.|Then press Start.
+Бум!|Bumm!|Boom!
+Ударих се.|Ich bin angestoßen.|I bumped into something.
+Поправи програмата.|Verbessere das Programm.|Fix the program.
+Намери еднаквите картинки.|Finde die gleichen Bilder.|Find the matching pictures.
+Намери картинката и нейната дума.|Finde das Bild und das passende Wort.|Find the picture and its word.
+Намери всички!|Du hast alle gefunden!|You found them all!
+Какво следва?|Was kommt als Nächstes?|What comes next?
+Кажи редицата на глас.|Sag die Reihe laut.|Say the pattern out loud.
+Какво се повтаря?|Was wiederholt sich?|What repeats?
+Стигнах!|Ich bin da!|I made it!
+Ти написа истинска програма.|Du hast ein echtes Programm geschrieben.|You wrote a real program.
+Спрях по средата.|Ich bin auf halbem Weg stehen geblieben.|I stopped halfway.
+Добави още стрелки.|Füg noch Pfeile hinzu.|Add more arrows.
+Пътят е дълъг, а блокчетата са малко.|Der Weg ist lang, aber es gibt nur wenige Blöcke.|The path is long, but there are only a few blocks.
+Натисни „Повтори“, сложи стрелка вътре и избери колко пъти.|Drück auf Wiederholen, leg einen Pfeil hinein und wähle, wie oft.|Press Repeat, put an arrow inside and choose how many times.
+Помисли какво се повтаря.|Überleg, was sich wiederholt.|Think about what repeats.
+Стигни до звездата с малко блокчета.|Erreiche den Stern mit wenigen Blöcken.|Reach the star with only a few blocks.
+Използвай „Повтори“.|Benutze Wiederholen.|Use Repeat.
+Сложи стрелка вътре в „Повтори“.|Leg einen Pfeil in Wiederholen hinein.|Put an arrow inside Repeat.
+Това се казва цикъл: компютърът повтаря вместо теб.|Das nennt man eine Schleife: Der Computer wiederholt für dich.|This is called a loop: the computer repeats it for you.
+Повтори повече пъти или добави стрелка.|Wiederhole öfter oder füg einen Pfeil hinzu.|Repeat more times or add an arrow.
+Може най-много 2 блокчета.|Höchstens zwei Blöcke sind erlaubt.|You can use two blocks at most.
+Може най-много 3 блокчета.|Höchstens drei Blöcke sind erlaubt.|You can use three blocks at most.
+Може най-много 4 блокчета.|Höchstens vier Blöcke sind erlaubt.|You can use four blocks at most.
+Може най-много 5 блокчета.|Höchstens fünf Blöcke sind erlaubt.|You can use five blocks at most.
+Може най-много 6 блокчета.|Höchstens sechs Blöcke sind erlaubt.|You can use six blocks at most.
+Карай със стрелките или с пръст.|Fahr mit den Pfeiltasten oder mit dem Finger.|Drive with the arrow keys or your finger.
+Мини през вратата с верния отговор!|Fahr durch das Tor mit der richtigen Antwort!|Drive through the gate with the right answer!
+Финал!|Ziel!|Finish!
+Ти си истински състезател!|Du bist ein echter Rennfahrer!|You are a real racer!
+Помогни на Дядо Коледа да раздаде подаръците!|Hilf dem Weihnachtsmann, die Geschenke zu verteilen!|Help Santa deliver the presents!
+Пусни подарък над комина.|Lass ein Geschenk über dem Schornstein fallen.|Drop a present above the chimney.
+Всички подаръци са раздадени!|Alle Geschenke sind verteilt!|All the presents are delivered!
+Не е това.|Das ist es nicht.|That's not it.
+Помисли пак.|Denk noch einmal nach.|Think again.
+Знаеш ли?|Wusstest du das?|Did you know?
+Уцели астероида с верния отговор!|Triff den Asteroiden mit der richtigen Antwort!|Hit the asteroid with the right answer!
+Движи се със стрелките или с пръст.|Beweg dich mit den Pfeiltasten oder mit dem Finger.|Move with the arrow keys or your finger.
+Стреляй с интервала или с „Огън“.|Schieß mit der Leertaste oder mit Feuer.|Shoot with the space bar or the Fire button.
+Защити планетата!|Du hast den Planeten verteidigt!|You defended the planet!
+Лети до града и натисни „Кацни“.|Flieg zur Stadt und drück auf Landen.|Fly to the city and press Land.
+Управлявай със стрелките или с пръст.|Steuere mit den Pfeiltasten oder mit dem Finger.|Steer with the arrow keys or your finger.
+Прочети гатанката, намери града и кацни.|Lies das Rätsel, finde die Stadt und lande.|Read the riddle, find the city and land.
+Лети със стрелките или с пръст.|Flieg mit den Pfeiltasten oder mit dem Finger.|Fly with the arrow keys or your finger.
+Кацна във всички градове.|Du bist in allen Städten gelandet.|You landed in all the cities.
+Ти си истински пилот!|Du bist ein echter Pilot!|You are a real pilot!
+Намери всички, които са точно като този горе.|Finde alle, die genau so aussehen wie der oben.|Find all the ones that look exactly like the one at the top.
+Прилича, но не е.|Ähnlich, aber nicht gleich.|Similar, but not the same.
+Вгледай се.|Schau genau hin.|Look closely.
+Орлово око!|Adlerauge!|Eagle eye!
+Намери разликите между двете картинки.|Finde die Unterschiede zwischen den beiden Bildern.|Find the differences between the two pictures.
+Тук картинките са еднакви.|Hier sind die Bilder gleich.|The pictures are the same here.
+Намери всички разлики!|Du hast alle Unterschiede gefunden!|You found all the differences!
+Кой кораб стига до съкровището?|Welches Schiff kommt zum Schatz?|Which ship reaches the treasure?
+Проследи линията с очи.|Folge der Linie mit den Augen.|Follow the line with your eyes.
+Тази линия води другаде.|Diese Linie führt woandershin.|This line leads somewhere else.
+Проследи пак.|Folge ihr noch einmal.|Follow it again.
+Точно този кораб!|Genau dieses Schiff!|That is the right ship!
+Намери същия пират.|Finde den gleichen Piraten.|Find the same pirate.
+Този е малко различен.|Dieser ist ein bisschen anders.|This one is a little different.
+Сравни шапката, брадата и обецата.|Vergleiche den Hut, den Bart und den Ohrring.|Compare the hat, the beard and the earring.
+Същият е!|Das ist der gleiche!|It's the same one!
+Свържи точките подред: едно, две, три…|Verbinde die Punkte der Reihe nach: eins, zwei, drei.|Connect the dots in order: one, two, three.
+Това е…|Das ist|It is
+звезда!|ein Stern!|a star!
+кораб!|ein Schiff!|a ship!
+риба!|ein Fisch!|a fish!
+сърце!|ein Herz!|a heart!
+ракета!|eine Rakete!|a rocket!
+котка!|eine Katze!|a cat!
+Първо намери ключа, после съкровището.|Finde zuerst den Schlüssel, dann den Schatz.|Find the key first, then the treasure.
+Имаш ключа!|Du hast den Schlüssel!|You have the key!
+Сега към съкровището.|Jetzt zum Schatz.|Now to the treasure.
+Съкровището е заключено.|Der Schatz ist verschlossen.|The treasure is locked.
+Първо вземи ключа.|Hol zuerst den Schlüssel.|Get the key first.
+Съкровището е наше!|Der Schatz gehört uns!|The treasure is ours!

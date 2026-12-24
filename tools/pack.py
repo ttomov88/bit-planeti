@@ -3,7 +3,7 @@ import json,hashlib,subprocess,numpy as np,os,base64,glob
 import soundfile as sf
 from concurrent.futures import ThreadPoolExecutor as P
 A='/home/claude/bit-planeti/';h=lambda s:hashlib.md5(s.encode()).hexdigest()+'.wav'
-d=json.load(open('phr.json'));T=json.load(open('tr/tr.json'));J=[(k,'out/'+h(k),0) for k in d if not k.startswith('bg')]
+d=json.load(open('phr.json'));T=json.load(open(A+'src/tr.json'));J=[(k,'out/'+h(k),0) for k in d if not k.startswith('bg')]
 for w,l in enumerate(('de','en')):J+=[(l+':'+k,'outt/'+h(l+':'+v[w]),w+1) for k,v in T.items()]
 def enc(j):
     x,sr=sf.read(j[1],dtype='float32');i=np.where(np.abs(x)>.012)[0];x=x[max(0,i[0]-int(.03*sr)):i[-1]+int(.1*sr)]
