@@ -1,7 +1,7 @@
 // ---------- КОМПЮТЪР: Детектив на файлове ----------
 // Четири случая: намери файл в папките, подреди файловете, дай добро име, върни изтрит файл от кошчето.
 G.det={p:'comp',em:'🕵️',name:'Детектив на файлове',n:4,play(c){
- const wi={bg:1,de:3,en:4}[st.ui],ok=n=>W.find(w=>w[1]==n),AN2=['котка','куче','риба','птица','жаба','кон'].map(ok),FO=['ябълка','банан','хляб','мляко','яйце','сирене'].map(ok),lv=c.lv;
+ const wi={bg:1,de:3,en:4}[st.ui],ok=n=>W.find(w=>w[1]==n),AN2=['котка','куче','риба','птица','жаба','кон'].map(ok),FO=['ябълка','банан','хляб','мляко','яйце','кашкавал'].map(ok),lv=c.lv;
  const nm=w=>w[wi].toLowerCase()==w[wi]||wi==3?w[wi]:w[wi].toLowerCase(),file=(e,n,x='')=>`<button class="fl" ${x}><span>${e}</span><b data-raw>${n}</b></button>`,fold=(n,x='',i='📁')=>`<button class="fl fo" ${x}><span>${i}</span><b>${n}</b></button>`;
  const box=(t,h,back)=>`<div class="fw"><header><button id="bk" aria-label="Назад" ${back?'':'disabled'}>◀</button><b>${t}</b></header><div class="fb">${h}</div></div>`;
  if(c.i==0){ // търсене: папка в папка според нивото
