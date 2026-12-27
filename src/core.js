@@ -27,7 +27,8 @@ let ac;const actx=()=>{ac=ac||new (window.AudioContext||window.webkitAudioContex
 let VI=null,vErr='';const packs={},clips=new Map();
 const grab=id=>new Promise((ok,no)=>{const t0=Date.now(),f=()=>{const e=document.getElementById(id);if(e&&(e.nextElementSibling||document.readyState!='loading')){const t=e.textContent;e.textContent='';ok(t)}else if(document.readyState!='loading'&&Date.now()-t0>2000)no(new Error(id));else setTimeout(f,60)};f()});
 const VP=window.VOICE_PACKS={},ext=src=>new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=()=>{s.remove();ok()};s.onerror=()=>{s.remove();no(new Error(src))};document.head.append(s)});
-const pack=i=>packs[i]=packs[i]||(VI.ext&&VI.ext[i]?ext(VI.ext[i]).then(()=>{const t=VP[i];delete VP[i];return t}):grab('voice-'+i)).then(s=>{const t=atob(s.trim()),u=new Uint8Array(t.length);for(let j=0;j<t.length;j++)u[j]=t.charCodeAt(j);return u.buffer}).catch(e=>{delete packs[i];vErr='не се зареди ('+e.message+')';throw e});
+const u64=s=>{const t=atob(s),u=new Uint8Array(t.length);for(let j=0;j<t.length;j++)u[j]=t.charCodeAt(j);return u.buffer};
+const pack=i=>packs[i]=packs[i]||(VI.ext&&VI.ext[i]?ext(VI.ext[i]).then(()=>{const t=VP[i];delete VP[i];return t}):grab('voice-'+i)).then(s=>u64(s.trim())).catch(e=>{delete packs[i];vErr='не се зареди ('+e.message+')';throw e});
 const vReady=grab('voice-index').then(s=>{VI=JSON.parse(s)}).catch(e=>{vErr='не се зареди ('+e.message+')';VI={n:0,k:{}}});
 const vState=()=>!st.snd?'Звукът е изключен.':vErr?'Гласът '+vErr+'.':!VI?'Гласът се зарежда…':ac&&ac.state!='running'?'Гласът е зареден, но браузърът спира звука. Докосни екрана.':'Гласът е зареден.';
 const clip=async k=>{if(clips.has(k))return clips.get(k);const p=VI.k[k];if(!p)return null;try{const b=await pack(p[0]),a=await actx().decodeAudioData(b.slice(p[1],p[1]+p[2]));clips.set(k,a);vErr='';if(clips.size>150)clips.delete(clips.keys().next().value);return a}catch(e){vErr=vErr||'не може да се пусне: '+e.message;return null}};
@@ -135,12 +136,13 @@ const stars3=n=>`<span class="st">${[1,2,3].map(i=>`<span class="${i<=n?'':'off'
 function planetView(k){top(PL.find(p=>p[0]==k)[1],'map');
  $('#view').innerHTML=`<div class="gbar">${bit({patch:k=='eye'})}${bubble('')}</div>${k=='eye'?'<div id="ship"></div>':''}<div class="dif" role="group" aria-label="Трудност">${['Автоматично','Лесно','Средно','Трудно'].map((t,i)=>`<button data-d="${i}" aria-pressed="${(st.dif[k]||0)==i}">${t}</button>`).join('')}</div><div class="games">${Object.entries(G).filter(([i,g])=>g.p==k&&(!g.xm||XM)).sort((a,b)=>(a[1].xm||a[1].late||0)-(b[1].xm||b[1].late||0)).map(([i,g])=>`<button class="game" data-g="${i}"><span class="em">${g.em}</span><b>${g.name}</b>${stars3(gs(i).best)}</button>`).join('')}</div>`;
  setBub(HI[k]);$$('.dif button').forEach(b=>b.onclick=()=>{st.dif[k]=+b.dataset.d;save();sPop();$$('.dif button').forEach(x=>x.setAttribute('aria-pressed',x===b))});$$('.game').forEach((b,i)=>{b.style.animationDelay=i*.06+'s';$('.em',b).style.animationDelay=-i*.5+'s'});$$('.game').forEach(b=>b.onclick=()=>{sPop();go(b.dataset.g)});bindSpk();if(k=='eye')ship()}
-function start(id){const g=G[id];top(g.name,g.p);$('#view').className='';$('#view').innerHTML=`<div class="gbar">${bit({patch:g.p=='eye'})}${bubble('')}<div class="dots">${'<i></i>'.repeat(g.n)}</div></div><div id="stage"></div>`;
- const c=ctx={id,g,lv:st.dif[g.p]||gs(id).lv,i:0,err:0,off:[],used:[],stage:$('#stage'),busy:false,rep:null,
+function start(id){const g={...G[id]},lv0=st.dif[g.p]||gs(id).lv;if(Array.isArray(g.n))g.n=g.n[lv0-1];top(g.name,g.p);$('#view').className='';$('#view').innerHTML=`<div class="gbar">${bit({patch:g.p=='eye'})}${bubble('')}<div class="dots">${'<i></i>'.repeat(g.n)}</div></div><div id="stage"></div>`;
+ const c=ctx={id,g,lv:lv0,i:0,err:0,off:[],used:[],stage:$('#stage'),busy:false,rep:null,
   on(t,e,f,o){t.addEventListener(e,f,o);c.off.push(()=>t.removeEventListener(e,f,o))},
   later(f,ms){const t=setTimeout(()=>{if(ctx===c)f()},ms);c.off.push(()=>clearTimeout(t))},
   every(f,ms){const t=setInterval(f,ms);c.off.push(()=>clearInterval(t));return t},
-  uniq(a,f=x=>x){let p=a.filter(x=>!c.used.includes(f(x)));if(!p.length){c.used=[];p=a}const x=pick(p);c.used.push(f(x));return x},
+  // Без повторение в играта, а между игрите първо се дава това, което не се е падало скоро. Пазят се само номера.
+  uniq(a,f=x=>x){const m=st.seen,k=id+c.lv+'_'+a.length+(st.ui=='bg'?'':st.ui),old=(m[k]||[]).filter(i=>i<a.length),all=a.map((_,i)=>i);let I=all.filter(i=>!c.used.includes(f(a[i])));if(!I.length){c.used=[];I=all}let F=I.filter(i=>!old.includes(i));if(!F.length)F=[old.find(i=>I.includes(i))];const i=pick(F);c.used.push(f(a[i]));m[k]=[...old.filter(j=>j!==i),i].slice(-Math.floor(a.length*.66)||a.length);save();return a[i]},
   tell(t,l){c.rep=null;setBub(t,l)},
   bad(m){c.err++;sNo();mood('sad');if(m)setBub(m)},
   ok(m,ms=1300){if(c.busy)return;c.busy=true;sOk();mood('hap');party();setBub(m||pick(['Браво!','Точно така!','Супер!','Страхотно!']));$$('.dots i').forEach((d,i)=>d.classList.toggle('on',i<=c.i));c.later(function nx(w=0){if(speaking()&&w<60&&!document.hidden&&ac&&ac.state=='running')return c.later(()=>nx(w+1),150);hush();c.i++;c.i<g.n?c.round():finish(c)},Math.max(ms,m?1500+m.length*45:0))},

@@ -1,4 +1,4 @@
-"""Пакети: 0 = немски/английски думи, следват немските реплики (в страницата), после английските (отделни файлове)."""
+"""Пакети: 0 = немски/английски думи (в страницата), следват немските и английските реплики (отделни файлове voice-de-N.js, voice-en-N.js)."""
 import json,hashlib,subprocess,numpy as np,os,base64,glob
 import soundfile as sf
 from concurrent.futures import ThreadPoolExecutor as P
@@ -11,7 +11,7 @@ def enc(j):
     return subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-ar','24000','-b:a',j[2],'-write_xing','0','-id3v2_version','0','-f','mp3','-'],input=x.astype('float32').tobytes(),capture_output=True,check=True).stdout
 F=sorted({j[1] for j in J})
 EN={f for k,f,w in J if w==2}
-with P(3) as p:B=dict(zip(F,p.map(lambda f:enc((0,f,'32k' if f in EN else '24k')),F)))
+with P(3) as p:B=dict(zip(F,p.map(lambda f:enc((0,f,'32k')),F)))
 packs=[];I={};ext={};seen={}
 for g in range(3):
     packs.append(bytearray())
@@ -20,10 +20,10 @@ for g in range(3):
         if f in seen and seen[f][3]==g:I[k]=seen[f][:3];continue
         if len(packs[-1])>1_000_000:packs.append(bytearray())
         I[k]=[len(packs)-1,len(packs[-1]),len(B[f])];seen[f]=I[k]+[g];packs[-1]+=B[f]
-        if g==2:ext[len(packs)-1]=1
-for f in glob.glob(A+'voice-en-*.js'):os.remove(f)
+        if g:ext[len(packs)-1]=('','de','en')[g]
+for f in glob.glob(A+'voice-??-*.js'):os.remove(f)
 b64=[base64.b64encode(bytes(b)).decode() for b in packs];E={}
-for n,i in enumerate(sorted(ext)):E[i]=f'voice-en-{n}.js';open(A+E[i],'w').write(f'VOICE_PACKS[{i}]="{b64[i]}";\n')
+for i in sorted(ext):E[i]=f'voice-{ext[i]}-{sum(ext[q]==ext[i] for q in ext if q<i)}.js';open(A+E[i],'w').write(f'VOICE_PACKS[{i}]="{b64[i]}";\n')
 S=lambda i,s:f'<script type="text/plain" id="{i}">{s}</script>\n'
 open(A+'voice/voice.html','w').write(S('voice-index',json.dumps({'n':len(packs),'k':I,'ext':E},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c'))+''.join(S(f'voice-{i}',b) for i,b in enumerate(b64) if i not in ext)+'<i hidden></i>\n')
 print(len(I),[len(b)//1000 for b in packs],E)
