@@ -1,0 +1,181 @@
+# ниво картинка | S изречение bg|de|en | Q въпрос bg|de|en | = стъпки
+1 🍎
+S Ани има 5 ябълки.|Ani hat 5 Äpfel.|Ani has 5 apples.
+S Тя дава 2 на Иво.|Sie gibt Ivo 2 davon.|She gives 2 of them to Ivo.
+Q Колко ябълки ѝ остават?|Wie viele Äpfel hat sie noch?|How many apples does she have left?
+= 5-2
+1 🐦
+S На клона има 3 птици.|Auf dem Ast sitzen 3 Vögel.|There are 3 birds on the branch.
+S Идват още 4.|Es kommen noch 4 dazu.|4 more arrive.
+Q Колко птици има сега?|Wie viele Vögel sind es jetzt?|How many birds are there now?
+= 3+4
+1 🚗
+S Петър има 4 колички.|Peter hat 4 Spielzeugautos.|Peter has 4 toy cars.
+S Баба му подарява още 2.|Oma schenkt ihm noch 2.|Grandma gives him 2 more.
+Q Колко колички има Петър сега?|Wie viele Autos hat Peter jetzt?|How many cars does Peter have now?
+= 4+2
+1 🎈
+S Лили има 6 балона.|Lili hat 6 Ballons.|Lily has 6 balloons.
+S Един балон се спуква.|Ein Ballon platzt.|One balloon pops.
+Q Колко балона остават?|Wie viele Ballons bleiben übrig?|How many balloons are left?
+= 6-1
+1 🍓
+S Мая изяде 3 ягоди.|Maja hat 3 Erdbeeren gegessen.|Maya ate 3 strawberries.
+S После изяде още 3.|Dann hat sie noch 3 gegessen.|Then she ate 3 more.
+Q Колко ягоди изяде Мая?|Wie viele Erdbeeren hat Maja gegessen?|How many strawberries did Maya eat?
+= 3+3
+1 🐟
+S В аквариума има 7 рибки.|Im Aquarium sind 7 Fische.|There are 7 fish in the tank.
+S 3 рибки се скриха.|3 Fische haben sich versteckt.|3 fish are hiding.
+Q Колко рибки се виждат?|Wie viele Fische sieht man?|How many fish can you see?
+= 7-3
+1 🍪
+S В чинията има 8 курабийки.|Auf dem Teller liegen 8 Kekse.|There are 8 biscuits on the plate.
+S Децата изяждат 4.|Die Kinder essen 4 davon.|The children eat 4 of them.
+Q Колко курабийки остават?|Wie viele Kekse bleiben übrig?|How many biscuits are left?
+= 8-4
+1 🌷
+S Мама купи 2 лалета.|Mama hat 2 Tulpen gekauft.|Mum bought 2 tulips.
+S Татко донесе още 5.|Papa hat noch 5 mitgebracht.|Dad brought 5 more.
+Q Колко са всички лалета?|Wie viele Tulpen sind es zusammen?|How many tulips are there altogether?
+= 2+5
+1 🐥
+S Кокошката има 6 пиленца.|Das Huhn hat 6 Küken.|The hen has 6 chicks.
+S Излюпват се още 3.|Es schlüpfen noch 3.|3 more hatch.
+Q Колко пиленца има сега?|Wie viele Küken sind es jetzt?|How many chicks are there now?
+= 6+3
+1 ⭐
+S Бит намери 4 звезди.|Bit hat 4 Sterne gefunden.|Bit found 4 stars.
+S После намери още 4.|Dann hat er noch 4 gefunden.|Then he found 4 more.
+Q Колко звезди има Бит?|Wie viele Sterne hat Bit?|How many stars does Bit have?
+= 4+4
+1 🧦
+S На въжето висят 9 чорапа.|An der Leine hängen 9 Socken.|There are 9 socks on the line.
+S Вятърът отнася 2.|Der Wind weht 2 davon weg.|The wind blows 2 of them away.
+Q Колко чорапа остават?|Wie viele Socken bleiben übrig?|How many socks are left?
+= 9-2
+1 🍌
+S Маймуната има 10 банана.|Der Affe hat 10 Bananen.|The monkey has 10 bananas.
+S Тя изяжда 5.|Er frisst 5 davon.|It eats 5 of them.
+Q Колко банана остават?|Wie viele Bananen bleiben übrig?|How many bananas are left?
+= 10-5
+2 🚌
+S В автобуса има 8 души.|Im Bus sind 8 Leute.|There are 8 people on the bus.
+S На спирката се качват още 7.|An der Haltestelle steigen noch 7 ein.|At the stop 7 more get on.
+Q Колко души има сега?|Wie viele Leute sind es jetzt?|How many people are there now?
+= 8+7
+2 🥚
+S В кутията има 12 яйца.|In der Schachtel sind 12 Eier.|There are 12 eggs in the box.
+S Мама взема 4 за торта.|Mama nimmt 4 für eine Torte.|Mum takes 4 for a cake.
+Q Колко яйца остават?|Wie viele Eier bleiben übrig?|How many eggs are left?
+= 12-4
+2 📚
+S Калин има 9 книги.|Kalin hat 9 Bücher.|Kalin has 9 books.
+S Рая има с 3 повече от него.|Raja hat 3 mehr als er.|Raya has 3 more than he does.
+Q Колко книги има Рая?|Wie viele Bücher hat Raja?|How many books does Raya have?
+= 9+3
+2 🥕
+S Заекът има 14 моркова.|Der Hase hat 14 Karotten.|The rabbit has 14 carrots.
+S Той изяжда 6.|Er frisst 6 davon.|It eats 6 of them.
+Q Колко моркова остават?|Wie viele Karotten bleiben übrig?|How many carrots are left?
+= 14-6
+2 ✏️
+S Нина има 11 молива.|Nina hat 11 Stifte.|Nina has 11 pencils.
+S Брат ѝ има с 5 по-малко.|Ihr Bruder hat 5 weniger.|Her brother has 5 fewer.
+Q Колко молива има брат ѝ?|Wie viele Stifte hat ihr Bruder?|How many pencils does her brother have?
+= 11-5
+2 ⚽
+S Иво вкара 6 гола.|Ivo hat 6 Tore geschossen.|Ivo scored 6 goals.
+S Самуил вкара 8.|Samuel hat 8 geschossen.|Samuel scored 8.
+Q Колко гола вкараха двамата общо?|Wie viele Tore haben beide zusammen geschossen?|How many goals did they score together?
+= 6+8
+2 🧩
+S Пъзелът има 20 части.|Das Puzzle hat 20 Teile.|The puzzle has 20 pieces.
+S Дара вече нареди 13.|Dara hat schon 13 gelegt.|Dara has already placed 13.
+Q Колко части остават?|Wie viele Teile fehlen noch?|How many pieces are left?
+= 20-13
+2 🎂
+S На рождения ден има 16 деца.|Auf der Geburtstagsfeier sind 16 Kinder.|There are 16 children at the birthday party.
+S 9 от тях са момичета.|9 davon sind Mädchen.|9 of them are girls.
+Q Колко са момчетата?|Wie viele Jungen sind da?|How many boys are there?
+= 16-9
+2 🍬
+S Бобо има 7 бонбона.|Bobo hat 7 Bonbons.|Bobo has 7 sweets.
+S Той иска да има 12.|Er möchte 12 haben.|He wants to have 12.
+Q Колко бонбона му трябват още?|Wie viele Bonbons braucht er noch?|How many more sweets does he need?
+= 12-7
+2 🧸
+S Играчката струва 15 евро.|Das Spielzeug kostet 15 Euro.|The toy costs 15 euros.
+S Яна има 10 евро.|Jana hat 10 Euro.|Yana has 10 euros.
+Q Колко евро ѝ трябват още?|Wie viele Euro braucht sie noch?|How many more euros does she need?
+= 15-10
+2 🐜
+S По пътеката вървят 9 мравки.|Auf dem Weg laufen 9 Ameisen.|9 ants are walking along the path.
+S След тях вървят още 9.|Hinter ihnen laufen noch 9.|9 more are walking behind them.
+Q Колко мравки вървят по пътеката?|Wie viele Ameisen laufen auf dem Weg?|How many ants are walking along the path?
+= 9+9
+2 🚂
+S Влакът има 17 вагона.|Der Zug hat 17 Waggons.|The train has 17 wagons.
+S На гарата откачат 8 от тях.|Am Bahnhof werden 8 davon abgehängt.|At the station 8 of them are left behind.
+Q Колко вагона остават?|Wie viele Waggons bleiben übrig?|How many wagons are left?
+= 17-8
+3 🍎
+S В 3 кошници има по 6 ябълки.|In 3 Körben liegen je 6 Äpfel.|There are 6 apples in each of 3 baskets.
+S Още 4 ябълки са на масата.|Noch 4 Äpfel liegen auf dem Tisch.|4 more apples are on the table.
+Q Колко са всички ябълки?|Wie viele Äpfel sind es insgesamt?|How many apples are there altogether?
+= 3*6;18+4
+3 🎟️
+S Един билет струва 5 евро.|Eine Karte kostet 5 Euro.|One ticket costs 5 euros.
+S Мама купува 4 билета и плаща с 50 евро.|Mama kauft 4 Karten und bezahlt mit 50 Euro.|Mum buys 4 tickets and pays with 50 euros.
+Q Колко евро ѝ връщат?|Wie viele Euro bekommt sie zurück?|How many euros does she get back?
+= 4*5;50-20
+3 📖
+S Книгата има 60 страници.|Das Buch hat 60 Seiten.|The book has 60 pages.
+S Рая прочете 25 вчера и 15 днес.|Raja hat gestern 25 und heute 15 gelesen.|Raya read 25 yesterday and 15 today.
+Q Колко страници ѝ остават?|Wie viele Seiten hat sie noch vor sich?|How many pages does she have left?
+= 25+15;60-40
+3 🚌
+S В автобуса има 32 души.|Im Bus sind 32 Leute.|There are 32 people on the bus.
+S На спирката слизат 8 и се качват 5.|An der Haltestelle steigen 8 aus und 5 ein.|At the stop 8 get off and 5 get on.
+Q Колко души има в автобуса сега?|Wie viele Leute sind jetzt im Bus?|How many people are on the bus now?
+= 32-8;24+5
+3 🍬
+S Бобо има 24 бонбона.|Bobo hat 24 Bonbons.|Bobo has 24 sweets.
+S Той ги разделя поравно между 4 деца.|Er verteilt sie gerecht an 4 Kinder.|He shares them equally among 4 children.
+Q Колко бонбона получава всяко дете?|Wie viele Bonbons bekommt jedes Kind?|How many sweets does each child get?
+= 24:4
+3 🌷
+S В градината има 5 реда по 7 лалета.|Im Garten sind 5 Reihen mit je 7 Tulpen.|There are 5 rows of 7 tulips in the garden.
+S Баба откъсна 3 за вазата.|Oma pflückte 3 für die Vase.|Grandma picked 3 for the vase.
+Q Колко лалета останаха в градината?|Wie viele Tulpen sind noch im Garten?|How many tulips are still in the garden?
+= 5*7;35-3
+3 🥚
+S Кокошките снесоха 18 яйца в събота и 14 в неделя.|Die Hühner legten am Samstag 18 Eier und am Sonntag 14.|The hens laid 18 eggs on Saturday and 14 on Sunday.
+S Баба подари 20 на съседите.|Oma schenkte den Nachbarn 20 davon.|Grandma gave 20 of them to the neighbours.
+Q Колко яйца останаха?|Wie viele Eier blieben übrig?|How many eggs were left?
+= 18+14;32-20
+3 🧱
+S Дара имаше 45 кубчета.|Dara hatte 45 Bausteine.|Dara had 45 building blocks.
+S Тя загуби 8 и подари 10.|Sie verlor 8 und verschenkte 10.|She lost 8 and gave away 10.
+Q Колко кубчета ѝ останаха?|Wie viele Bausteine blieben ihr?|How many blocks did she have left?
+= 45-8;37-10
+3 🎭
+S В театъра има 8 реда по 5 места.|Im Theater gibt es 8 Reihen mit je 5 Plätzen.|The theatre has 8 rows of 5 seats.
+S 12 места са празни.|12 Plätze sind leer.|12 seats are empty.
+Q Колко места са заети?|Wie viele Plätze sind besetzt?|How many seats are taken?
+= 8*5;40-12
+3 🖍️
+S Учителката има 6 кутии по 10 пастела.|Die Lehrerin hat 6 Schachteln mit je 10 Wachsstiften.|The teacher has 6 boxes of 10 crayons.
+S Тя раздава 42 пастела на децата.|Sie verteilt 42 Wachsstifte an die Kinder.|She hands out 42 crayons to the children.
+Q Колко пастела ѝ остават?|Wie viele Wachsstifte hat sie noch?|How many crayons does she have left?
+= 6*10;60-42
+3 🚲
+S В събота Калин измина 12 километра с колело.|Am Samstag fuhr Kalin 12 Kilometer mit dem Rad.|On Saturday Kalin cycled 12 kilometres.
+S В неделя измина с 5 повече.|Am Sonntag fuhr er 5 mehr.|On Sunday he cycled 5 more than that.
+Q Колко километра измина за двата дни?|Wie viele Kilometer fuhr er an beiden Tagen zusammen?|How many kilometres did he cycle on both days together?
+= 12+5;12+17
+3 🍕
+S Две пици са нарязани на по 6 парчета.|Zwei Pizzen sind in je 6 Stücke geschnitten.|Two pizzas are cut into 6 slices each.
+S 3 деца си ги делят поравно.|3 Kinder teilen sie gerecht unter sich auf.|3 children share them equally.
+Q Колко парчета получава всяко дете?|Wie viele Stücke bekommt jedes Kind?|How many slices does each child get?
+= 2*6;12:3
