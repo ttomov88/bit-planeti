@@ -1,0 +1,193 @@
+# ниво картинка | S изречение bg|de|en | Q въпрос bg|de|en|номер на изречението с отговора | A верен / грешен / грешен (bg;de;en)
+1 🐱🥛
+S Котката Мица е бяла.|Die Katze Miza ist weiß.|Mitsa the cat is white.
+S Тя пие мляко.|Sie trinkt Milch.|She drinks milk.
+S После спи на стола.|Dann schläft sie auf dem Stuhl.|Then she sleeps on the chair.
+Q Какво пие Мица?|Was trinkt Miza?|What does Mitsa drink?|2
+A мляко;Milch;milk/вода;Wasser;water/сок;Saft;juice
+Q Къде спи Мица?|Wo schläft Miza?|Where does Mitsa sleep?|3
+A на стола;auf dem Stuhl;on the chair/на леглото;auf dem Bett;on the bed/под масата;unter dem Tisch;under the table
+1 🚗🐶
+S Ани има червена количка.|Ani hat ein rotes Spielzeugauto.|Ani has a red toy car.
+S Тя я бута в парка.|Sie schiebt es im Park.|She pushes it in the park.
+S Кучето тича след количката.|Der Hund läuft dem Auto nach.|The dog runs after the car.
+Q Какъв цвят е количката?|Welche Farbe hat das Auto?|What colour is the car?|1
+A червена;rot;red/синя;blau;blue/зелена;grün;green
+Q Кой тича след количката?|Wer läuft dem Auto nach?|Who runs after the car?|3
+A кучето;der Hund;the dog/котката;die Katze;the cat/момчето;der Junge;the boy
+1 🤖🌷
+S Бит е в градината.|Bit ist im Garten.|Bit is in the garden.
+S Той полива три цветя.|Er gießt drei Blumen.|He waters three flowers.
+S Едно цвете е жълто.|Eine Blume ist gelb.|One flower is yellow.
+Q Къде е Бит?|Wo ist Bit?|Where is Bit?|1
+A в градината;im Garten;in the garden/в кухнята;in der Küche;in the kitchen/в училище;in der Schule;at school
+Q Колко цветя полива Бит?|Wie viele Blumen gießt Bit?|How many flowers does Bit water?|2
+A три;drei;three/две;zwei;two/пет;fünf;five
+1 🍎🌳
+S Днес е топло.|Heute ist es warm.|It is warm today.
+S Иво яде ябълка под дървото.|Ivo isst einen Apfel unter dem Baum.|Ivo is eating an apple under the tree.
+S Птица пее на клона.|Ein Vogel singt auf dem Ast.|A bird is singing on the branch.
+Q Какво яде Иво?|Was isst Ivo?|What is Ivo eating?|2
+A ябълка;einen Apfel;an apple/банан;eine Banane;a banana/хляб;Brot;bread
+Q Къде пее птицата?|Wo singt der Vogel?|Where is the bird singing?|3
+A на клона;auf dem Ast;on the branch/на покрива;auf dem Dach;on the roof/в клетката;im Käfig;in the cage
+1 🎣🐟
+S Мая и дядо са на реката.|Maja und Opa sind am Fluss.|Maya and Grandpa are at the river.
+S Мая хвана малка риба.|Maja hat einen kleinen Fisch gefangen.|Maya caught a small fish.
+S После я пусна обратно.|Dann hat sie ihn wieder freigelassen.|Then she let it go.
+Q С кого е Мая?|Mit wem ist Maja dort?|Who is Maya with?|1
+A с дядо;mit Opa;with Grandpa/с баба;mit Oma;with Grandma/с мама;mit Mama;with Mum
+Q Какво направи Мая с рибата?|Was hat Maja mit dem Fisch gemacht?|What did Maya do with the fish?|3
+A пусна я;freigelassen;let it go/изяде я;gegessen;ate it/нарисува я;gemalt;drew it
+1 ⛄🥕
+S Вали сняг.|Es schneit.|It is snowing.
+S Децата правят снежен човек.|Die Kinder bauen einen Schneemann.|The children are making a snowman.
+S Носът му е морков.|Seine Nase ist eine Karotte.|His nose is a carrot.
+Q Какво правят децата?|Was bauen die Kinder?|What are the children making?|2
+A снежен човек;einen Schneemann;a snowman/пясъчен замък;eine Sandburg;a sandcastle/книжна лодка;ein Papierboot;a paper boat
+Q Какво има вместо нос?|Was hat er als Nase?|What does he have for a nose?|3
+A морков;eine Karotte;a carrot/камък;einen Stein;a stone/копче;einen Knopf;a button
+2 🎂🍓
+S В събота Лили има рожден ден.|Am Samstag hat Lili Geburtstag.|Lily's birthday is on Saturday.
+S Тя става на седем години.|Sie wird sieben Jahre alt.|She is turning seven.
+S Мама прави торта с ягоди.|Mama macht eine Torte mit Erdbeeren.|Mum is making a cake with strawberries.
+S Вечерта идват пет приятели.|Am Abend kommen fünf Freunde.|Five friends are coming in the evening.
+Q Кога е рожденият ден на Лили?|Wann hat Lili Geburtstag?|When is Lily's birthday?|1
+A в събота;am Samstag;on Saturday/в неделя;am Sonntag;on Sunday/в понеделник;am Montag;on Monday
+Q С какво е тортата?|Was ist auf der Torte?|What is on the cake?|3
+A с ягоди;Erdbeeren;strawberries/с банани;Bananen;bananas/с шоколад;Schokolade;chocolate
+Q Колко приятели идват?|Wie viele Freunde kommen?|How many friends are coming?|4
+A пет;fünf;five/седем;sieben;seven/три;drei;three
+2 🐢🐰
+S Костенурката Тапи върви бавно.|Die Schildkröte Tapi geht langsam.|Tapi the turtle walks slowly.
+S По пътя тя среща заек.|Unterwegs trifft sie einen Hasen.|On the way she meets a rabbit.
+S Заекът ѝ помага и носи тежката чанта.|Der Hase hilft ihr und trägt die schwere Tasche.|The rabbit helps her and carries the heavy bag.
+S Двамата стигат заедно до езерото.|Zusammen kommen sie zum See.|They reach the lake together.
+Q Кого среща Тапи?|Wen trifft Tapi?|Who does Tapi meet?|2
+A заек;einen Hasen;a rabbit/таралеж;einen Igel;a hedgehog/лисица;einen Fuchs;a fox
+Q Какво носи заекът?|Was trägt der Hase?|What does the rabbit carry?|3
+A чантата;die Tasche;the bag/шапката;den Hut;the hat/кошницата;den Korb;the basket
+Q Докъде стигат двамата?|Wohin kommen die beiden?|Where do they get to?|4
+A до езерото;zum See;to the lake/до гората;zum Wald;to the forest/до къщата;zum Haus;to the house
+2 🤖🔋
+S Сутрин батерията на Бит е пълна.|Am Morgen ist Bits Batterie voll.|In the morning Bit's battery is full.
+S Цял ден той помага на децата.|Den ganzen Tag hilft er den Kindern.|All day he helps the children.
+S Вечер батерията е почти празна.|Am Abend ist die Batterie fast leer.|In the evening the battery is almost empty.
+S Тогава Бит се зарежда и заспива.|Dann lädt Bit seine Batterie auf und schläft ein.|Then Bit recharges his battery and falls asleep.
+Q Кога батерията е пълна?|Wann ist die Batterie voll?|When is the battery full?|1
+A сутрин;am Morgen;in the morning/на обяд;am Mittag;at noon/вечер;am Abend;in the evening
+Q Какво прави Бит цял ден?|Was macht Bit den ganzen Tag?|What does Bit do all day?|2
+A помага на децата;Er hilft den Kindern.;helps the children/гледа филми;Er schaut Filme.;watches films/играе в снега;Er spielt im Schnee.;plays in the snow
+Q Защо Бит се зарежда?|Warum lädt Bit seine Batterie auf?|Why does Bit recharge his battery?|3
+A няма сили;Er hat keine Kraft mehr.;he is out of energy/навън е студено;Draußen ist es kalt.;it is cold outside/иска да свети;Er möchte leuchten.;he wants to glow
+2 ✉️☀️
+S Калин пише писмо на баба.|Kalin schreibt Oma einen Brief.|Kalin is writing a letter to Grandma.
+S В края рисува слънце.|Am Ende malt er eine Sonne.|At the end he draws a sun.
+S После слага писмото в плик.|Dann steckt er den Brief in einen Umschlag.|Then he puts the letter in an envelope.
+S Татко го носи в пощата.|Papa bringt ihn zur Post.|Dad takes it to the post office.
+Q На кого пише Калин?|Wem schreibt Kalin?|Who is Kalin writing to?|1
+A на баба;Oma;Grandma/на дядо;Opa;Grandpa/на татко;Papa;Dad
+Q Какво рисува Калин?|Was malt Kalin?|What does Kalin draw?|2
+A слънце;eine Sonne;a sun/къща;ein Haus;a house/сърце;ein Herz;a heart
+Q Кой носи писмото в пощата?|Wer bringt den Brief zur Post?|Who takes the letter to the post office?|4
+A татко;Papa;Dad/мама;Mama;Mum/Калин;Kalin;Kalin
+2 🌧️☂️
+S Сутринта Рая видя черни облаци.|Am Morgen sah Raja schwarze Wolken.|In the morning Raya saw black clouds.
+S Тя взе чадъра си.|Sie nahm ihren Regenschirm mit.|She took her umbrella.
+S На обяд заваля силен дъжд.|Am Mittag fing es stark an zu regnen.|At noon it started to rain hard.
+S Рая се прибра суха.|Raja kam trocken nach Hause.|Raya came home dry.
+Q Какво видя Рая сутринта?|Was sah Raja am Morgen?|What did Raya see in the morning?|1
+A черни облаци;schwarze Wolken;black clouds/голяма дъга;einen Regenbogen;a big rainbow/бял сняг;weißen Schnee;white snow
+Q Кога заваля?|Wann fing es an zu regnen?|When did it start to rain?|3
+A на обяд;am Mittag;at noon/сутринта;am Morgen;in the morning/вечерта;am Abend;in the evening
+Q Защо Рая остана суха?|Warum blieb Raja trocken?|Why did Raya stay dry?|2
+A имаше чадър;Sie hatte einen Schirm.;she had an umbrella/беше вкъщи;Sie war zu Hause.;she was at home/не валя;Es regnete nicht.;it did not rain
+2 🐿️🌳
+S През есента катерицата събира орехи.|Im Herbst sammelt das Eichhörnchen Nüsse.|In autumn the squirrel gathers nuts.
+S Тя ги крие под стария дъб.|Es versteckt sie unter der alten Eiche.|It hides them under the old oak.
+S Идва зимата и навсякъде има сняг.|Dann kommt der Winter, und überall liegt Schnee.|Then winter comes, and there is snow everywhere.
+S През зимата катерицата яде своите орехи.|Im Winter frisst das Eichhörnchen seine Nüsse.|In winter the squirrel eats its nuts.
+Q Какво събира катерицата?|Was sammelt das Eichhörnchen?|What does the squirrel gather?|1
+A орехи;Nüsse;nuts/гъби;Pilze;mushrooms/листа;Blätter;leaves
+Q Къде ги крие?|Wo versteckt es sie?|Where does it hide them?|2
+A под дъба;unter der Eiche;under the oak/в реката;im Fluss;in the river/под камък;unter einem Stein;under a stone
+Q Кога катерицата яде орехите?|Wann frisst es die Nüsse?|When does it eat the nuts?|4
+A през зимата;im Winter;in winter/през лятото;im Sommer;in summer/през пролетта;im Frühling;in spring
+3 🔑🚲
+S Бобо загуби ключа за колелото си.|Bobo hat den Schlüssel für sein Fahrrad verloren.|Bobo lost the key to his bike.
+S Той потърси в стаята, но там го нямаше.|Er suchte im Zimmer, aber dort war der Schlüssel nicht.|He looked in his room, but it was not there.
+S После провери якето си и намери само бонбон.|Dann schaute er in seine Jacke und fand nur ein Bonbon.|Then he checked his jacket and found only a sweet.
+S Накрая погледна в обувките.|Zum Schluss schaute er in die Schuhe.|Finally he looked in his shoes.
+S Ключът беше в лявата обувка!|Der Schlüssel war im linken Schuh!|The key was in the left shoe!
+S Бобо се засмя и излезе да кара.|Bobo lachte und fuhr los.|Bobo laughed and went out for a ride.
+Q За какво е ключът?|Wofür ist der Schlüssel?|What is the key for?|1
+A за колелото;für das Fahrrad;for the bike/за вратата;für die Tür;for the door/за шкафа;für den Schrank;for the cupboard
+Q Какво намери Бобо в якето?|Was fand Bobo in der Jacke?|What did Bobo find in the jacket?|3
+A бонбон;ein Bonbon;a sweet/монета;eine Münze;a coin/ключа;den Schlüssel;the key
+Q Къде беше ключът?|Wo war der Schlüssel?|Where was the key?|5
+A в лявата обувка;im linken Schuh;in the left shoe/в дясната обувка;im rechten Schuh;in the right shoe/в джоба на якето;in der Jackentasche;in the jacket pocket
+3 👩‍🚀🌼
+S Космонавтката Ема кацна на малка планета.|Die Astronautin Emma landete auf einem kleinen Planeten.|Emma the astronaut landed on a small planet.
+S Там тревата и камъните бяха сини.|Dort waren das Gras und die Steine blau.|The grass and the stones there were blue.
+S Ема видя само едно жълто цвете.|Emma sah nur eine einzige gelbe Blume.|Emma saw only one yellow flower.
+S Тя не го откъсна, защото беше единствено.|Sie pflückte sie nicht, denn es gab nur diese eine.|She did not pick it, because it was the only one.
+S Вместо това го поля с вода.|Stattdessen gab sie ihr Wasser.|Instead, she gave it some water.
+S На другия ден до него растяха още две.|Am nächsten Tag wuchsen daneben noch zwei.|The next day two more were growing beside it.
+Q Какъв цвят беше тревата?|Welche Farbe hatte das Gras?|What colour was the grass?|2
+A синя;blau;blue/жълта;gelb;yellow/зелена;grün;green
+Q Защо Ема не откъсна цветето?|Warum pflückte Emma die Blume nicht?|Why didn't Emma pick the flower?|4
+A беше само едно;Es gab nur eine.;there was only one/имаше бодли;Sie hatte Dornen.;it had thorns/беше много високо;Sie war zu hoch.;it was too tall
+Q Колко цветя имаше накрая?|Wie viele Blumen gab es am Ende?|How many flowers were there at the end?|6
+A три;drei;three/две;zwei;two/едно;eine;one
+3 🍪🥚
+S Във вторник Нина и брат ѝ пекоха курабийки.|Am Dienstag backten Nina und ihr Bruder Kekse.|On Tuesday Nina and her brother baked biscuits.
+S Нина смеси брашно, масло и захар.|Nina mischte Mehl, Butter und Zucker.|Nina mixed flour, butter and sugar.
+S Брат ѝ взе две яйца, но едното падна на пода.|Ihr Bruder nahm zwei Eier, aber eins fiel auf den Boden.|Her brother took two eggs, but one fell on the floor.
+S Двамата почистиха и взеха ново яйце.|Die beiden wischten den Boden auf und nahmen ein neues Ei.|They cleaned up and took a new egg.
+S Скоро кухнята замириса чудесно.|Bald roch es in der Küche wunderbar.|Soon the kitchen smelled wonderful.
+S Първата курабийка дадоха на баба.|Den ersten Keks gaben sie Oma.|They gave the first biscuit to Grandma.
+Q В кой ден пекоха курабийки?|An welchem Tag backten sie Kekse?|On which day did they bake biscuits?|1
+A във вторник;am Dienstag;on Tuesday/в четвъртък;am Donnerstag;on Thursday/в неделя;am Sonntag;on Sunday
+Q Какво падна на пода?|Was fiel auf den Boden?|What fell on the floor?|3
+A едно яйце;ein Ei;an egg/захарта;der Zucker;the sugar/брашното;das Mehl;the flour
+Q Кой получи първата курабийка?|Wer bekam den ersten Keks?|Who got the first biscuit?|6
+A баба;Oma;Grandma/Нина;Nina;Nina/брат ѝ;ihr Bruder;her brother
+3 🦔🐦
+S През пролетта таралежът Боцко се събуди гладен.|Im Frühling wachte der Igel Bozko hungrig auf.|In spring Botsko the hedgehog woke up hungry.
+S В градината още нямаше ябълки.|Im Garten gab es noch keine Äpfel.|There were no apples in the garden yet.
+S До висока купа с вода стоеше жадно врабче.|Neben einer hohen Schüssel mit Wasser saß ein durstiger Spatz.|A thirsty sparrow sat by a tall bowl of water.
+S Боцко бутна камък до купата и врабчето се качи да пие.|Bozko schob einen Stein an die Schüssel, und der Spatz stieg hinauf und trank.|Botsko pushed a stone to the bowl, and the sparrow climbed up and drank.
+S После врабчето му показа място с много червеи.|Dann zeigte der Spatz ihm eine Stelle mit vielen Würmern.|Then the sparrow showed him a place with lots of worms.
+S Оттогава двамата са приятели.|Seitdem sind die beiden Freunde.|They have been friends ever since.
+Q Кога се събуди Боцко?|Wann wachte Bozko auf?|When did Botsko wake up?|1
+A през пролетта;im Frühling;in spring/през есента;im Herbst;in autumn/през зимата;im Winter;in winter
+Q Как Боцко помогна на врабчето?|Wie half Bozko dem Spatz?|How did Botsko help the sparrow?|4
+A бутна камък;Er schob einen Stein.;he pushed a stone/донесе ябълка;Er brachte einen Apfel.;he brought an apple/намери червеи;Er fand Würmer.;he found worms
+Q Какво искаше врабчето?|Was wollte der Spatz?|What did the sparrow want?|3
+A да пие вода;Wasser trinken;to drink water/да яде ябълки;Äpfel essen;to eat apples/да спи;schlafen;to sleep
+3 📚🦖
+S Класът на Самуил отиде в библиотеката.|Samuels Klasse ging in die Bibliothek.|Samuel's class went to the library.
+S Всяко дете можеше да вземе една книга.|Jedes Kind durfte ein Buch mitnehmen.|Each child could take one book.
+S Самуил искаше книгата за динозаври, но Дара вече я държеше.|Samuel wollte das Buch über Dinosaurier, aber Dara hatte es schon.|Samuel wanted the book about dinosaurs, but Dara already had it.
+S Тогава той избра книга за вулкани.|Da nahm er ein Buch über Vulkane.|So he chose a book about volcanoes.
+S След една седмица двамата си размениха книгите.|Nach einer Woche tauschten die beiden ihre Bücher.|After a week they swapped their books.
+S Така всеки прочете по две книги.|So las jeder zwei Bücher.|So each of them read two books.
+Q Коя книга искаше първо Самуил?|Welches Buch wollte Samuel zuerst?|Which book did Samuel want first?|3
+A за динозаври;über Dinosaurier;about dinosaurs/за вулкани;über Vulkane;about volcanoes/за ракети;über Raketen;about rockets
+Q Какво направиха след една седмица?|Was machten sie nach einer Woche?|What did they do after a week?|5
+A размениха книгите;Sie tauschten.;swapped the books/купиха нови книги;Sie kauften neue Bücher.;bought new books/загубиха книгите;Sie verloren die Bücher.;lost the books
+Q Колко книги прочете Дара?|Wie viele Bücher las Dara?|How many books did Dara read?|6
+A две;zwei;two/една;eins;one/три;drei;three
+3 🏕️🔦
+S Семейството пристигна в планината следобед.|Die Familie kam am Nachmittag in den Bergen an.|The family arrived in the mountains in the afternoon.
+S Първо татко и Яна опънаха палатката.|Zuerst bauten Papa und Jana das Zelt auf.|First Dad and Yana put up the tent.
+S После мама запали огън и свари супа.|Dann machte Mama ein Feuer und kochte Suppe.|Then Mum lit a fire and made soup.
+S През нощта Яна чу странен шум и се уплаши.|In der Nacht hörte Jana ein seltsames Geräusch und bekam Angst.|At night Yana heard a strange noise and got scared.
+S Татко светна с фенера и видя малко еленче.|Papa machte die Taschenlampe an und sah ein kleines Reh.|Dad switched on the torch and saw a little deer.
+S Всички се засмяха и заспаха спокойно.|Alle lachten und schliefen ruhig ein.|Everyone laughed and slept peacefully.
+Q Какво направиха първо?|Was machten sie zuerst?|What did they do first?|2
+A опънаха палатката;Sie bauten das Zelt auf.;put up the tent/запалиха огън;Sie machten ein Feuer.;lit a fire/свариха супа;Sie kochten Suppe.;made soup
+Q Защо Яна се уплаши?|Warum bekam Jana Angst?|Why did Yana get scared?|4
+A чу шум;Sie hörte ein Geräusch.;she heard a noise/заваля дъжд;Es regnete.;it rained/угасна огънят;Das Feuer ging aus.;the fire went out
+Q Кой вдигна шума?|Wer machte das Geräusch?|Who made the noise?|5
+A еленче;ein Reh;a little deer/татко;Papa;Dad/вятърът;der Wind;the wind
