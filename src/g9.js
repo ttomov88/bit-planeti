@@ -3,7 +3,7 @@
 const FCOL=[['сини','сините','#2f7de0','#1a56a8'],['червени','червените','#ea4335','#a82318'],['жълти','жълтите','#ffd02e','#c99100'],['зелени','зелените','#35b765','#1d7a40'],['лилави','лилавите','#9b5de5','#6430a8']];
 G.fishing={p:'lang',em:'🎣',name:'Бит рибар',n:1,play(c){arcade(c,A=>{
  music(c,'sea');const lv=c.lv-1,SEA=196,TOP=132,DOWN=[330,350,370][lv],V=[44,56,72][lv],NEED=[9,6,7][lv],LY=[254,304,354,404,454],sp=sparks(),wi={bg:1,de:3,en:4}[st.ui],pool=lv?W.filter(w=>w[lv==1?wi:3].length<=[0,7,9][lv]):[];
- const img=new Image();img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(bit().replace('<svg class="bit"','<svg xmlns="http://www.w3.org/2000/svg" width="400" height="524"'));
+ const img=new Image();img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(bit().replace('<svg class="bit"','<svg xmlns="http://www.w3.org/2000/svg" width="520" height="540"').replace('viewBox="0 -22 200 262"','viewBox="-30 -30 260 270"'));
  const per=()=>A.W<620?1:2,its=[],bub=Array.from({length:16},()=>({x:Math.random(),y:Math.random(),r:2+Math.random()*4})),jel=[];
  let hx=A.W/2,hy=TOP,s=0,got=null,want=null,aim=null,tgt=null,lang='',cnt=0,done=0,miss=0,end=0,msg=lv?'Посочи картинката!':'Посочи рибата!',mt=3,sting=0,lock=null,used=[];
  const isT=o=>!!tgt&&!o.gone&&(lv?o.w===tgt:o.k===tgt);
@@ -38,7 +38,7 @@ G.fishing={p:'lang',em:'🎣',name:'Бит рибар',n:1,play(c){arcade(c,A=>{
   g.strokeStyle='#ffffff70';g.lineWidth=1.5;bub.forEach(b=>{const y=SEA+20+((b.y*300-A.t*22*(b.r/3))%300+300)%300;g.beginPath();g.arc(b.x*W1+Math.sin(A.t+b.r)*6,y,b.r,0,7);g.stroke()});
   jel.forEach(j=>jelly(g,j));its.forEach(o=>{if(o.gone)return;const y=o.y+(o===got?0:Math.sin(A.t*2+o.p)*4);lv?thing(g,o.x,y,o.w):fish(g,o.x,y,o.k,o===got?1:Math.sign(o.v),1,A.t+o.p)});
   // лодка с Бит и въдица
-  const by=Math.sin(A.t*1.7)*3,bx=hx-74,tilt=Math.sin(A.t*1.3)*.02,tx=hx,ty=88+by+(s==2&&got?8:0);g.save();g.translate(bx,SEA-8+by);g.rotate(tilt);if(img.complete&&img.naturalWidth)g.drawImage(img,-46,-104,88,115);
+  const by=Math.sin(A.t*1.7)*3,bx=hx-74,tilt=Math.sin(A.t*1.3)*.02,tx=hx,ty=88+by+(s==2&&got?8:0);g.save();g.translate(bx,SEA-8+by);g.rotate(tilt);if(img.complete&&img.naturalWidth)g.drawImage(img,-59.2,-107.5,114.4,118.5);
   g.fillStyle='#8a4f2a';g.beginPath();g.moveTo(-82,-14);g.quadraticCurveTo(-66,32,-34,32);g.lineTo(34,32);g.quadraticCurveTo(66,32,82,-18);g.lineTo(60,-12);g.lineTo(-62,-10);g.fill();g.fillStyle='#d94f2b';g.beginPath();g.moveTo(-84,-16);g.quadraticCurveTo(0,4,84,-20);g.lineTo(80,-6);g.quadraticCurveTo(0,17,-79,-3);g.fill();g.strokeStyle='#5f3318';g.lineWidth=2;g.beginPath();g.moveTo(-66,14);g.quadraticCurveTo(0,26,66,12);g.stroke();g.restore();
   g.strokeStyle='#7a4a22';g.lineWidth=6;g.lineCap='round';g.beginPath();g.moveTo(bx+28,SEA-34+by);g.quadraticCurveTo(bx+46,ty+8,tx,ty);g.stroke();g.strokeStyle='#f3d9a8';g.lineWidth=2;g.beginPath();g.moveTo(bx+28,SEA-34+by);g.quadraticCurveTo(bx+46,ty+8,tx,ty);g.stroke();
   g.strokeStyle='#fff';g.lineWidth=2;g.beginPath();g.moveTo(tx,ty);g.lineTo(hx,hy);g.stroke();g.strokeStyle='#e9eef2';g.lineWidth=4;g.beginPath();g.moveTo(hx,hy-6);g.lineTo(hx,hy+9);g.arc(hx-7,hy+9,7,0,3);g.stroke();el(g,'#e8452f',hx,hy-9,5,6);

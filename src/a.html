@@ -93,6 +93,11 @@ table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:6px;bord
 .fl{width:118px;background:none;border-radius:14px;padding:8px 4px;color:var(--ink)}.fl span{display:block;font-size:52px;line-height:1.15}.fl b{display:block;font-size:17px;line-height:1.15;overflow-wrap:anywhere}.fl b span{display:inline;font-size:inherit}.fl.on{background:#cfe4ff;outline:3px solid var(--blu)}.fl.yes{background:#a9e5bd;outline:3px solid #2f9e55}
 .fd2{width:150px;min-height:116px;padding:6px;font-size:18px}.fd2 span{font-size:50px;line-height:1.1}.fd2 i{font-style:normal;font-size:15px;min-height:18px}
 @media(max-width:640px){.opt[data-a]{min-width:54px!important;min-height:52px!important}#lp,#un,#go{padding:6px 12px;font-size:17px}.bub{flex-direction:column;align-items:stretch;gap:8px}.bub .lis{align-self:flex-end;min-height:44px;padding:4px 14px}.fw header{font-size:16px;gap:6px;padding-right:6px}.fw #re{font-size:15px;padding:4px 9px}.fl{width:92px}.fl span{font-size:42px}.fl b{font-size:15px}.fd2{width:100px;font-size:15px}.fd2 span{font-size:40px}}
+.bit{overflow:visible}
+.wd{display:grid!important;grid-template-columns:minmax(200px,300px) minmax(0,1fr);gap:18px;align-items:start;align-content:start;justify-items:stretch}.wp{position:sticky;top:0;text-align:center}#wb{width:min(32vh,210px);margin:22px auto 10px;padding:0 0 0 0}#wb .bit{width:100%}.wp .btn{font-size:17px;min-height:48px;padding:6px 14px}
+.wt{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.wt button{border-radius:999px;padding:9px 16px;min-height:46px;font-size:18px;font-weight:900;background:#ffffffb0;color:var(--ink)}.wt [aria-selected=true]{background:var(--ink);color:#fff}
+.wg{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px}.wi{position:relative;background:#ffffffd9;border-radius:18px;padding:8px 6px;min-height:112px;color:var(--ink);border:4px solid transparent}.wi svg{display:block;width:100%;height:68px}.wi b{display:block;font-size:15px;line-height:1.15;margin-top:4px;overflow-wrap:anywhere;hyphens:auto}.wi.on{border-color:#2f9e55;background:#fff}.wi:disabled svg,.wi:disabled>span{opacity:.35;filter:grayscale(.8)}.wi:disabled b{opacity:.6}.wi i{position:absolute;right:6px;top:6px;background:#ffc928;border-radius:999px;font-style:normal;font-weight:900;font-size:15px;padding:2px 9px}
+@media(max-width:640px){.wd{grid-template-columns:minmax(0,1fr)}.wp{position:static}#wb{width:130px;margin:14px auto 6px}.wg{grid-template-columns:repeat(3,minmax(0,1fr))}.wt button{font-size:16px;padding:7px 12px}.wi b{font-size:13px}}
 </style>
 <style>
 @keyframes twk{50%{opacity:.15}}
@@ -114,7 +119,7 @@ table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:6px;bord
 @keyframes sway{0%,100%{transform:rotate(-6deg) translateY(2px)}50%{transform:rotate(6deg) translateY(-5px)}}
 @keyframes sea{to{transform:translateX(-120px)}}
 .bit{overflow:visible}.bit .bd{animation:breathe 3s ease-in-out infinite}.bit .ey{animation:blink 4.200s infinite;transform-origin:100px 76px}.bit .an{animation:glow 1.600s infinite}
-.bit .ar{transform-origin:158px 150px}.host .ar{animation:wave 6s 1s infinite}.bit .mo{transform-origin:100px 98px}.bit.tk .mo{animation:talk .26s infinite}
+.bit .ar{transform-origin:158px 150px}.host .ar{animation:wave 6s 1s infinite}.host .ar.hd{animation:none}.bit .mo{transform-origin:100px 98px}.bit.tk .mo{animation:talk .26s infinite}
 .bit.hap{animation:jump .7s ease-out 2}.bit.sad{animation:sad .8s}
 .pl svg{overflow:visible;animation:flt 5s ease-in-out infinite;transition:scale .2s}.pl:hover svg{animation:flt 1.500s ease-in-out infinite;scale:1.08}.pl:active svg{scale:.9}
 .pl .orb{transform-origin:100px 100px;animation:orb 9s linear infinite}.pl .pd{transform-origin:100px 100px;animation:wig 3.600s ease-in-out infinite}

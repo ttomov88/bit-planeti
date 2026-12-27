@@ -8,9 +8,10 @@ for w,l in enumerate(('de','en')):J+=[(l+':'+k,'outt/'+h(l+':'+v[w]),w+1) for k,
 def enc(j):
     x,sr=sf.read(j[1],dtype='float32');i=np.where(np.abs(x)>.012)[0];x=x[max(0,i[0]-int(.03*sr)):i[-1]+int(.1*sr)]
     r=np.sqrt((x[np.abs(x)>.02]**2).mean());x=np.clip(x*min(.12/r,.97/np.abs(x).max()),-1,1);n=int(.02*sr);x[-n:]*=np.linspace(1,0,n)
-    return subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-ar','24000','-b:a','32k','-write_xing','0','-id3v2_version','0','-f','mp3','-'],input=x.astype('float32').tobytes(),capture_output=True,check=True).stdout
+    return subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-ar','24000','-b:a',j[2],'-write_xing','0','-id3v2_version','0','-f','mp3','-'],input=x.astype('float32').tobytes(),capture_output=True,check=True).stdout
 F=sorted({j[1] for j in J})
-with P(3) as p:B=dict(zip(F,p.map(lambda f:enc((0,f)),F)))
+EN={f for k,f,w in J if w==2}
+with P(3) as p:B=dict(zip(F,p.map(lambda f:enc((0,f,'32k' if f in EN else '24k')),F)))
 packs=[];I={};ext={};seen={}
 for g in range(3):
     packs.append(bytearray())
