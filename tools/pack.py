@@ -23,7 +23,7 @@ for g in range(3):
         if g:ext[len(packs)-1]=('','de','en')[g]
 for f in glob.glob(A+'voice-??-*.js'):os.remove(f)
 b64=[base64.b64encode(bytes(b)).decode() for b in packs];E={}
-for i in sorted(ext):E[i]=f'voice-{ext[i]}-{sum(ext[q]==ext[i] for q in ext if q<i)}.js';open(A+E[i],'w').write(f'VOICE_PACKS[{i}]="{b64[i]}";\n')
+for i in sorted(ext):E[i]=f'voice-{ext[i]}-{sum(ext[q]==ext[i] for q in ext if q<i)}.js';open(A+E[i],'w').write(f'VOICE_PACKS.h{i}="{hashlib.md5(bytes(packs[i])).hexdigest()[:8]}";VOICE_PACKS[{i}]="{b64[i]}";\n')
 S=lambda i,s:f'<script type="text/plain" id="{i}">{s}</script>\n'
-open(A+'voice/voice.html','w').write(S('voice-index',json.dumps({'n':len(packs),'k':I,'ext':E},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c'))+''.join(S(f'voice-{i}',b) for i,b in enumerate(b64) if i not in ext)+'<i hidden></i>\n')
+open(A+'voice/voice.html','w').write(S('voice-index',json.dumps({'n':len(packs),'k':I,'ext':E,'h':{i:hashlib.md5(bytes(packs[i])).hexdigest()[:8] for i in ext}},ensure_ascii=False,separators=(',',':')).replace('<','\\u003c'))+''.join(S(f'voice-{i}',b) for i,b in enumerate(b64) if i not in ext)+'<i hidden></i>\n')
 print(len(I),[len(b)//1000 for b in packs],E)
